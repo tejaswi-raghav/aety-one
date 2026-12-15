@@ -1,0 +1,36 @@
+{
+  "envelope": "aety.lab.envelope/1",
+  "principles": [
+    "Every venture stays independently operable. ÆTY ONE works with none of these connected, and none of them needs ÆTY ONE.",
+    "No shared database. Exchange is by versioned JSON files or, later, explicit HTTPS endpoints that each side owns.",
+    "No personal data crosses an interface without the person's explicit consent for that transfer.",
+    "Concepts stay labelled as concepts in every receiving system (concept: true is mandatory in the envelope).",
+    "This is a specification only. Nothing here is implemented, and no other repository has been read or changed."
+  ],
+  "ventures": [
+    { "id": "pathless", "name": "Pathless Productions", "role": "Role is defined in its own repository and is not restated here.",
+      "provides": ["WARDROBE_MANIFEST: look ids, names, levels, silhouette text, palette hex values, render-still paths", "SHOT_REFERENCE: a look plus a camera preset name"],
+      "consumes": ["MOOD_REFERENCE: image URLs and notes supplied by the venture, shown only in the journal if the owner agrees"],
+      "open": ["Who owns render stills used in a film?", "Is a cinema module in ÆTY (ÆTY CINEMA) wanted before this interface?"] },
+    { "id": "mercy", "name": "MERCY", "role": "Role is defined in its own repository and is not restated here.",
+      "provides": ["CONCEPT_CARD: a look summary with the honesty fields attached"],
+      "consumes": ["Nothing proposed until the venture’s owner states a need."],
+      "open": ["What, if anything, should MERCY receive from a fashion concept?", "Does any person-linked data ever need to cross? Default answer: no."] },
+    { "id": "lattice", "name": "Lattice", "role": "A private, invite-only social network, a digital living room.",
+      "provides": ["SHARE_CARD: one look or one saved Engine concept as a card a member can post to a private circle, with the concept label intact", "EMBLEM_SVG: a personal emblem the member chose to share"],
+      "consumes": ["Nothing. Lattice members’ data is not read by ÆTY."],
+      "open": ["Does Lattice want read-only embeds, or file import only?", "Moderation of shared concepts is Lattice’s decision."] },
+    { "id": "ark", "name": "ARK", "role": "Role is defined in its own repository and is not restated here.",
+      "provides": ["ARCHIVE_RECORD: a look’s dossier as an immutable, versioned record (id, version, content hash, concept flag)"],
+      "consumes": ["Nothing proposed."],
+      "open": ["Hash scheme and retention are for ARK to define.", "Whether a digital product passport specimen belongs in ARK."] },
+    { "id": "noesis", "name": "NOESIS", "role": "Role is defined in its own repository and is not restated here.",
+      "provides": ["TECH_REGISTER: the technology register as data (id, class ESTABLISHED/EXPERIMENTAL/SPECULATIVE, status)"],
+      "consumes": ["RESEARCH_NOTE: citations a researcher chooses to attach to a register entry, shown with their author’s name and date."],
+      "open": ["Review process for changing a class from SPECULATIVE to EXPERIMENTAL.", "Who may attach research notes."] },
+    { "id": "thelab", "name": "THE LAB", "role": "A private institution app (Project Civilization) built from THE LAB Bible.",
+      "provides": ["VENTURE_STATUS: ÆTY ONE’s module list with LIVE or PLANNED status, so the institution can show the true state", "CONCEPT_CARD"],
+      "consumes": ["IDENTITY_HINT: only a signed-in display name, if the person chooses to carry it across. No profile data."],
+      "open": ["Does THE LAB want to pull status, or should ÆTY push a file?", "Sign-in is THE LAB’s concern. ÆTY has no accounts."] }
+  ]
+}
