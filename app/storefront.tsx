@@ -85,12 +85,12 @@ function Navigation({ count, openCart, menuOpen, setMenuOpen }: { count: number;
     <header className="nav">
       <a className="wordmark" href="/">ÆTY ONE®</a>
       <nav className="nav-links" aria-label="Primary navigation">
-        <a href="/drop-01">SHOP</a><a href="/odin">MEET ODIN</a><a href="/aetyverse">AETYVERSE</a><a href="/archive">ARCHIVE</a><a href="/#manifesto">MANIFESTO</a>
+        <a href="/">ANATOMY 2100</a><a href="/drop-01">SHOP</a><a href="/odin">MEET ODIN</a><a href="/aetyverse">AETYVERSE</a><a href="/archive">ARCHIVE</a><a href="/system#manifesto">MANIFESTO</a>
       </nav>
       <button className="cart-link" onClick={openCart}>CART ({count})</button>
       <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle menu">{menuOpen ? <X /> : <Menu />}</button>
     </header>
-    {menuOpen && <div className="mobile-menu"><a href="/drop-01">DROP 01</a><a href="/odin">MEET ODIN</a><a href="/aetyverse">AETYVERSE</a><a href="/archive">ARCHIVE</a><a href="/#manifesto">MANIFESTO</a><button onClick={openCart}>CART ({count})</button><small>SYSTEM ACTIVE / 2026</small></div>}
+    {menuOpen && <div className="mobile-menu"><a href="/">ANATOMY 2100</a><a href="/drop-01">DROP 01</a><a href="/odin">MEET ODIN</a><a href="/aetyverse">AETYVERSE</a><a href="/archive">ARCHIVE</a><a href="/system#manifesto">MANIFESTO</a><button onClick={openCart}>CART ({count})</button><small>SYSTEM ACTIVE / 2026</small></div>}
   </>;
 }
 
