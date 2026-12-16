@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { FAMILIES, looksOf } from '@/lib/anatomy/looks';
 import { AeMark } from '@/components/a2/Brand';
 
-export const metadata: Metadata = { title: 'Journal — ÆTY ONE ANATOMY 2100', description: 'A fashion magazine you can enter: eight chapters, eight layouts, twenty-four conceptual looks.' };
+export const metadata: Metadata = { title: 'Journal — ÆTY ONE ANATOMY 2100', description: 'A fashion magazine you can enter: nine chapters, twenty-seven conceptual looks.' };
 
 export default function Journal() {
   return (
@@ -12,7 +12,7 @@ export default function Journal() {
         <h1>THE ARCHITECTURE OF <em>BEING</em></h1>
         <div className="a2-j-cover-row">
           <AeMark size={120} stroke={4} />
-          <p>A body is structure, surface and light. This issue reads it in eight chapters, each its own layout, each with three looks at three levels of truth. Scroll, or jump to a chapter.</p>
+          <p>A body is structure, surface and light. This issue reads it in nine chapters, each its own layout, each with three looks at three levels of truth. Scroll, or jump to a chapter.</p>
           <nav aria-label="Chapters" className="a2-j-toc">{FAMILIES.map((f) => <a key={f.id} href={`#${f.id}`}><span>{f.no}</span>{f.name}</a>)}</nav>
         </div>
       </header>

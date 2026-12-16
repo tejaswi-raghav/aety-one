@@ -22,6 +22,7 @@ export const FAMILIES: Family[] = [
   { id: 'ananta', no: '06', name: 'ANANTA', tagline: 'Drape, computed.', brief: 'A study of Indian draping — the sari, the pleat, the pallu — through computational geometry. Studies only: the craft traditions it looks at are to be developed with artisans, not replaced by them.', accent: '#A99E8B', ground: '#F1EBE0', ink: '#292B2D', keywords: ['PLEAT', 'PALLU', 'BORDER', 'DRAPE'], layout: 'f', hero: 'irid' },
   { id: 'lattice', no: '07', name: 'LATTICE', tagline: 'Structure without surface.', brief: 'Diagrids, cellular cages and parametric networks. Cloth is reduced to the minimum the structure needs.', accent: '#A6DDF2', ground: '#F5F6F7', ink: '#080808', keywords: ['DIAGRID', 'CELL', 'NODE', 'PARAMETER'], layout: 'g', hero: 'steel' },
   { id: 'artifact', no: '08', name: 'ARTIFACT', tagline: 'Recovered from a future.', brief: 'Eyewear, cuffs, collars, rings, belts and carry objects that look excavated rather than designed.', accent: '#C5C9CE', ground: '#E3E6E9', ink: '#080808', keywords: ['OPTIC', 'CUFF', 'RELIC', 'MODULE'], layout: 'h', hero: 'chrome' },
+  { id: 'vanguard', no: '09', name: 'VANGUARD', tagline: 'Dressed to be seen from a rooftop.', brief: 'Androgynous hero-wear for a future that expects to be looked at: shoulder fins, tether harnesses, gauntlets and mantles on cuts that ignore gender. Silhouette first, then hardware. Concept designs: no cape has ever flown.', accent: '#C5C9CE', ground: '#E4E7EA', ink: '#080808', keywords: ['MANTLE', 'GAUNTLET', 'TETHER', 'EMBLEM'], layout: 'c', hero: 'titanium' },
 ];
 export const familyById = (id: FamilyId) => FAMILIES.find((f) => f.id === id)!;
 
@@ -233,6 +234,30 @@ export const LOOKS: Look[] = [
     seams: ['n/a (digital)'], closures: ['n/a (digital)'], structure: ['None (digital)'], accessories: ['Crown', 'Visor', 'Cuffs', 'Collar', 'Floating object'], styling: 'Digital only.', motion: 'The knot sculpture turns slowly above the shoulders.',
     extraBom: [], prototype: ['Digital only. The crown informs the physical jewellery study.'], note: 'The floating sculpture is digital-only.',
   },
+  {
+    id: 'sentinel-suit', n: 25, code: 'AE-25', name: 'SENTINEL SUIT', family: 'vanguard', level: 1, hero: false,
+    concept: 'Tailoring with a hero silhouette: a titanium-finish jacket with shoulder fins, a black stand-collar underlayer, a tether harness and a wide trouser with a steel rail seam. Cut to read the same on any body.',
+    silhouette: { front: 'Wide shoulder line, nipped jacket, long column trouser; harness straps cross the chest.', back: 'Clean back with two crossing tether straps.', side: 'Fins project past the shoulder; the trouser falls straight.' },
+    flat: 'jacket-trouser', materials: ['Metallic-finish technical twill (candidate)', 'Black satin-feel underlayer', 'Webbing harness (candidate)', 'Black wool-blend wide trouser', 'Stainless rail trim'], colorways: cw(['Titanium on Black', ['#9299A1', '#080808']], ['Mercury on Black', ['#C5C9CE', '#080808']], ['Ice on Charcoal', ['#A6DDF2', '#292B2D']]),
+    seams: ['Tailored canvas construction', 'Rail seam piped and stitched'], closures: ['Concealed front button', 'Buckle plates on harness'], structure: ['Shoulder pads with fin inserts', 'Harness stitched to jacket at shoulder and waist'], accessories: ['Wrap visor', 'Platform boot'], styling: 'Worn buttoned, harness over the jacket. Visor optional.', motion: 'Harness moves with the jacket; fins stay fixed.',
+    extraBom: [{ item: 'Shoulder fin inserts', spec: 'Rigid but light; material TBD' }, { item: 'Tether harness webbing + buckle plates', spec: 'Supplier TBD' }, { item: 'Rail seam trim', spec: 'Finish and nickel release TBD' }], prototype: ['Fit test across a range of body shapes', 'Harness chafe and sit-down test', 'Fin snag test in doorways and transport'],
+  },
+  {
+    id: 'aegis-mantle', n: 26, code: 'AE-26', name: 'AEGIS MANTLE', family: 'vanguard', level: 2, hero: true,
+    concept: 'A black bodysuit under a titanium cuirass, pauldron shells, steel gauntlets with blade fins, a chrome Æ chest emblem and a reflective mantle that hangs from the shoulders.',
+    silhouette: { front: 'Chest emblem on a sculpted cuirass; domed shoulders; gauntlets to the elbow.', back: 'The mantle falls in a narrow wedge to the knee.', side: 'Mantle trails behind; pauldrons sit above the arm line.' },
+    flat: 'jacket-trouser', materials: ['Stretch bodysuit (candidate)', 'Moulded shell cuirass, titanium-finish (research)', 'Thermoformed pauldron shells', 'Steel-finish gauntlets', 'Reflective woven mantle'], colorways: cw(['Titanium on Black', ['#9299A1', '#080808']], ['Steel on Black', ['#666D75', '#080808']], ['Ice on Black', ['#A6DDF2', '#080808']]),
+    seams: ['Bodysuit with flatlock seams', 'Shells riveted to a harness base'], closures: ['Back zip on bodysuit', 'Magnetic mantle clasps (research)'], structure: ['Cuirass shell', 'Pauldron shells', 'Gauntlets with hinged forearm plates'], accessories: ['Wrap visor', 'Utility belt', 'Thigh plates', 'Platform boot'], styling: 'Visor on, hair back. Mantle can be unclipped.', motion: 'Mantle sways and settles; shells are fixed.',
+    extraBom: [{ item: 'Cuirass + pauldron shells', spec: 'Thermoformed or cast; material TBD' }, { item: 'Gauntlets with blade fins', spec: 'Edge safety review required' }, { item: 'Reflective mantle yardage', spec: 'Supplier and weight TBD' }, { item: 'Mantle clasps', spec: 'Magnet safety review TBD' }], prototype: ['Shell mock-ups in lightweight polymer', 'Range-of-motion test: arm lift, sitting and driving', 'Mantle snag and breakaway review', 'Blade-fin edge and pinch review'],
+  },
+  {
+    id: 'zenith-ascendant', n: 27, code: 'AE-27', name: 'ZENITH ASCENDANT', family: 'vanguard', level: 3, hero: false,
+    concept: 'A figure with a floating halo, seven detached blade-wings and a mantle of frozen light. Pure image: nothing here can be worn.',
+    silhouette: { front: 'Halo above the head; emblem on the chest; gauntlets.', back: 'Seven blades fan from behind the shoulders.', side: 'Mantle streams like ice.' },
+    flat: 'gown', materials: ['Digital chrome', 'Digital frozen-light textile'], colorways: cw(['Chrome', ['#C5C9CE', '#080808']], ['Ice', ['#A6DDF2', '#F5F6F7']], ['Steel', ['#666D75', '#080808']]),
+    seams: ['n/a (digital)'], closures: ['n/a (digital)'], structure: ['None (digital)'], accessories: ['Halo', 'Blade-wings', 'Visor'], styling: 'Digital only.', motion: 'Blades and halo drift; the mantle moves like water.',
+    extraBom: [], prototype: ['Digital only. A research image for the L02 mantle and shell work.'], note: 'The halo and blade-wings float and cannot be built.',
+  },
 ];
 export const lookById = (id: string) => LOOKS.find((l) => l.id === id);
 export const looksOf = (f: FamilyId) => LOOKS.filter((l) => l.family === f);
@@ -251,6 +276,7 @@ const ASSESS: Record<FamilyId, Record<(typeof KEYS)[number], Row>> = {
   ananta: A([['OK', 'OK', 'Lightweight if woven base is light.'], ['OK', 'OK', 'Pleats allow movement.'], ['OK', 'OK', 'Woven base breathes.'], ['OK', 'WATCH', 'Metal collar and armlets need nickel-safe finishes.'], ['OK', 'WATCH', 'Pleat bundle can restrict stride without testing.'], ['OK', 'WATCH', 'Heat-set pleats must survive washing.'], ['OK', 'WATCH', 'Faceted jewellery edges to be rounded.'], ['OK', 'OK', 'Natural and woven options breathe.'], ['OK', 'WATCH', 'Border work requires craft partners and time.']]),
   lattice: A([['OK', 'WATCH', 'Cage mass depends on tube material.'], ['OK', 'WATCH', 'Nodes must flex; tubes should not.'], ['OK', 'OK', 'Open cage breathes.'], ['OK', 'WATCH', 'Node edges against skin.'], ['OK', 'RISK', 'Cage can collide with limbs and furniture.'], ['OK', 'WATCH', 'Joint fatigue unknown.'], ['OK', 'RISK', 'Open tubes and nodes can pinch or snag.'], ['OK', 'OK', 'Open structure is cool.'], ['OK', 'WATCH', 'Cage tooling is custom.']]),
   artifact: A([['OK', 'WATCH', 'Collar and bag weight must be tested.'], ['OK', 'WATCH', 'Rigid collar limits neck movement.'], ['OK', 'OK', 'Open jewellery does not affect ventilation.'], ['WATCH', 'WATCH', 'Nickel release and allergens must be verified.'], ['OK', 'WATCH', 'Visor affects peripheral vision.'], ['OK', 'WATCH', 'Cast metal finish durability unknown.'], ['WATCH', 'RISK', 'Spikes and points must be blunted.'], ['OK', 'OK', 'Minimal.'], ['OK', 'WATCH', 'Small-batch casting needed.']]),
+  vanguard: A([['WATCH', 'WATCH', 'Shells, fins and gauntlets add mass; weigh a worn prototype.'], ['OK', 'RISK', 'Rigid shoulders and gauntlets limit arm lift and driving posture.'], ['OK', 'WATCH', 'Bodysuit under a shell traps heat.'], ['OK', 'WATCH', 'Hard parts need lining; metals nickel-safe.'], ['OK', 'WATCH', 'Pauldrons catch on doorways, seatbelts and crowds.'], ['OK', 'WATCH', 'Shell attachment points fatigue; unknown.'], ['OK', 'RISK', 'Blade fins and fin tips need rounding and a snag review.'], ['OK', 'WATCH', 'Layers and shells hold heat.'], ['OK', 'RISK', 'Shells, gauntlets and mantle are small-batch, multi-supplier work.']]),
 };
 export function assess(look: Look) {
   return KEYS.map((k) => {
@@ -270,6 +296,7 @@ const BOM: Record<FamilyId, BomLine[]> = {
   ananta: [{ item: 'Primary textile', spec: 'Woven base; handloom option' }, { item: 'Pleat finishing', spec: 'Heat-set or hand-set' }, { item: 'Fastenings', spec: 'Hooks, zips' }, { item: 'Border', spec: 'Metallic embroidery with artisans' }],
   lattice: [{ item: 'Primary textile', spec: 'Knit or translucent polymer' }, { item: 'Structure', spec: 'Cage or knit grid, L02 only' }, { item: 'Fastenings', spec: 'Hidden zips, hooks' }, { item: 'Trims', spec: 'Elastic, labels' }],
   artifact: [{ item: 'Primary textile', spec: 'Charcoal twill' }, { item: 'Jewellery', spec: 'Cast or fabricated metal, nickel-safe' }, { item: 'Hardware', spec: 'Clasps, hinges, rods' }, { item: 'Trims', spec: 'Lining, labels' }],
+  vanguard: [{ item: 'Primary textile', spec: 'Metallic-finish twill and stretch knit, TBD' }, { item: 'Structure', spec: 'Shells, pads and fins; L02 only' }, { item: 'Fastenings', spec: 'Buckles, zips, magnets' }, { item: 'Trims', spec: 'Webbing, lining, labels' }],
 };
 export const bomOf = (look: Look): BomLine[] => look.level === 3 ? [] : [...BOM[look.family], ...look.extraBom];
 
