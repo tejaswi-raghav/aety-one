@@ -14,7 +14,7 @@ export type Part = {
 export type Overrides = { fold: number; density: number; ease: number; colorway: number; rough?: number; mat?: MatKey };
 export const DEFAULT_OV: Overrides = { fold: 0.5, density: 0.5, ease: 0.5, colorway: 0 };
 
-export type FamilyId = 'exoskeleton' | 'origami' | 'mercury' | 'cryogen' | 'monolith' | 'ananta' | 'lattice' | 'artifact';
+export type FamilyId = 'exoskeleton' | 'origami' | 'mercury' | 'cryogen' | 'monolith' | 'ananta' | 'lattice' | 'artifact' | 'vanguard';
 
 export const TINTS: Record<FamilyId, (string | undefined)[]> = {
   exoskeleton: [undefined, '#8d949b', '#a6ddf2'],
@@ -25,6 +25,7 @@ export const TINTS: Record<FamilyId, (string | undefined)[]> = {
   ananta: [undefined, '#c5c9ce', '#a99e8b'],
   lattice: [undefined, '#a6ddf2', '#ddd3c2'],
   artifact: [undefined, '#9299a1', '#ddd3c2'],
+  vanguard: [undefined, '#c5c9ce', '#a6ddf2'],
 };
 
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
@@ -418,7 +419,10 @@ export function eyewearGeo() {
   const rail = (y: number) => taperTube(new THREE.CatmullRomCurve3(Array.from({ length: 24 }, (_, k) => { const a = lerp(-1.3, 1.3, k / 23); return V(Math.sin(a) * 0.112, y, Math.cos(a) * 0.112); })), () => 0.0036, 40, 6);
   const wing = (s: number) => xf(new THREE.ConeGeometry(0.014, 0.12, 4), [s * 0.12, 1.74, 0.02], [Math.PI / 2 + 0.4, 0, -s * 1.1]);
   const temple = (s: number) => taperTube(new THREE.CatmullRomCurve3([V(s * 0.108, 1.705, 0.04), V(s * 0.1, 1.7, -0.05), V(s * 0.09, 1.68, -0.13)]), (t) => 0.0045 * (1 - t * 0.5), 12, 6);
-  return { lens, frame: join([rail(1.731), rail(1.679), wing(1), wing(-1), temple(1), temple(-1)]) };
+  const frame = join([rail(1.731), rail(1.679), wing(1), wing(-1), temple(1), temple(-1)]);
+  const DROP = -0.075; // sits at eye level on the mannequin head (centre 1.68)
+  lens.translate(0, DROP, 0); frame.translate(0, DROP, 0);
+  return { lens, frame };
 }
 export function cuffGeo() {
   const knot = (s: number) => xf(new THREE.TorusKnotGeometry(0.02, 0.0045, 90, 8, 2, 3), [s * 0.086, 1.685, -0.005], [0, Math.PI / 2, 0.4]);
@@ -503,6 +507,107 @@ function artifact(variant: number, ov: Overrides): Part[] {
 }
 
 /* ------------------------------------------------------------------ */
+/* VANGUARD — androgynous hero-wear. Original forms: shoulder fins,   */
+/* tether harness, gauntlets, mantle. Every look is a concept.        */
+function armSeg(y0: number, y1: number, ease: (yl: number) => number, o: Partial<LoftOpts> = {}, n = 6) {
+  const secs: Section[] = [];
+  for (let i = 0; i <= n; i++) { const yl = lerp(y0, y1, i / n); const b = armAt(yl); const e = ease(yl); secs.push({ y: yl, rx: b.rx + e, rz: b.rz + e }); }
+  return loft({ sections: secs, radial: 32, rows: 30, ...o });
+}
+function emblemGeo(scale = 1) {
+  const segs: [number, number, number, number][] = [[-1, 0, -0.4, 1.6], [-0.4, 1.6, 0.35, 0], [-0.75, 0.5, 0.1, 0.5], [0.35, 0, 0.35, 1.6], [-0.4, 1.6, 1.1, 1.6], [0.35, 0.8, 0.95, 0.8], [0.35, 0, 1.1, 0]];
+  const gs = segs.map(([a, b, c, d]) => new THREE.TubeGeometry(new THREE.LineCurve3(V(a, b, 0), V(c, d, 0)), 2, 0.055, 8, false));
+  const g = join(gs); g.translate(-0.05, -0.8, 0); g.scale(0.052 * scale, 0.052 * scale, 0.052 * scale * 1.4); return g;
+}
+const strap = (pts: THREE.Vector3[], r = 0.009) => taperTube(new THREE.CatmullRomCurve3(pts), () => r, 60, 6);
+function tetherHarness(): THREE.BufferGeometry {
+  const f = (y: number) => torsoAt(y).rz + 0.03; const sx = (y: number) => torsoAt(y).rx + 0.03;
+  const gs: THREE.BufferGeometry[] = [];
+  for (const s of [-1, 1]) {
+    gs.push(strap([V(s * 0.12, 1.43, f(1.43) - 0.01), V(s * 0.09, 1.3, f(1.3)), V(s * 0.04, 1.16, f(1.16)), V(-s * 0.05, 1.02, f(1.02))], 0.011));
+    gs.push(strap([V(s * 0.19, 1.3, -(f(1.3)) + 0.02), V(s * 0.12, 1.18, -(f(1.18))), V(-s * 0.02, 1.04, -(f(1.04)))], 0.01));
+  }
+  gs.push(xf(rbox(0.07, 0.05, 0.018, 0.006), [0, 1.2, f(1.2) + 0.004]));
+  gs.push(xf(rbox(0.05, 0.04, 0.016, 0.006), [0, 1.04, f(1.04) + 0.004]));
+  return join(gs);
+}
+function pauldron(s: number, r = 0.13, lift = 0.02) {
+  const sh = new THREE.SphereGeometry(r, 28, 12, 0, Math.PI * 2, 0, Math.PI * 0.46); sh.scale(1.2, 0.62, 1.05);
+  const rim = new THREE.TorusGeometry(r * 1.2, 0.007, 6, 36); rim.rotateX(Math.PI / 2); rim.scale(1, 1, 1.05 / 1.2 * 1.0);
+  return xf(join([sh, rim]), [s * 0.235, 1.41 + lift, 0], [0, 0, -s * 0.42]);
+}
+function shoulderFin(s: number, len = 0.22, h = 0.07) {
+  const g = new THREE.ConeGeometry(0.03, len, 4); g.rotateZ(-s * Math.PI / 2); g.scale(1, h / 0.06, 0.55);
+  return xf(g, [s * (0.27 + len * 0.36), 1.49 + len * 0.1, -0.01], [0, 0, s * 0.42]);
+}
+function gauntlet(variant: number) {
+  const body = armSeg(-0.27, -0.6, (yl) => 0.03 + 0.012 * Math.sin((yl + 0.27) * 55), { power: 2.4 });
+  const rings = [-0.31, -0.4, -0.49].map((y) => xf(new THREE.TorusGeometry(0.052 - (0.27 + y) * -0.0, 0.006, 6, 32), [0, y, 0], [Math.PI / 2, 0, 0]));
+  const fin = xf(new THREE.ConeGeometry(0.02, variant ? 0.22 : 0.14, 4), [0, -0.4, -0.075], [Math.PI, 0, 0], [1, 1, 0.5]);
+  return { body, hw: join([...rings, fin]) };
+}
+function mantle(wide: number, longer: number) {
+  return surface((u, v, t) => {
+    const w = lerp(0.17, 0.3 + wide, Math.pow(v, 0.85));
+    t.set((u - 0.5) * 2 * w, lerp(1.5, 1.5 - longer, v), -0.1 - Math.pow(v, 1.4) * 0.34 + 0.03 * Math.sin(u * 14 + v * 5) * v);
+  }, 26, 34);
+}
+
+function vanguard(variant: number, ov: Overrides): Part[] {
+  const P: Part[] = [];
+  const ex = (ov.ease - 0.5) * 0.04;
+  const char = mat('charcoal', ov), ink = mat('ink', ov, false), ti = mat('titanium', ov, false), steel = mat('steel', ov, false), chrome = mat('chrome', ov, false);
+  const ew = eyewearGeo();
+  if (variant === 0) {
+    /* L01 — SENTINEL SUIT: structured tailoring, wide trouser, tether harness */
+    P.push(part({ id: 'shirt', label: 'Stand-collar underlayer', geo: torsoLoft(0.86, 1.5, () => 0.01, { power: 2.4 }), mat: ink, attach: 'torso', layer: 1 }));
+    P.push(part({ id: 'jacket', label: 'Structured jacket', geo: torsoLoft(0.66, 1.46, (y) => 0.034 + ex + (y > 1.3 ? 0.03 : 0) + (y < 0.9 ? 0.02 : 0), { power: 2.5, rows: 70 }), mat: mat('titanium', ov), attach: 'torso', primary: true, layer: 2 }));
+    P.push(...arms('sleeve', 'Jacket sleeve', armLoft(-0.58, () => 0.03 + ex, { power: 2.8 }), mat('titanium', ov), 2, { primary: true }));
+    P.push(part({ id: 'fins', label: 'Shoulder fins', geo: join([shoulderFin(-1), shoulderFin(1)]), mat: steel, attach: 'torso', layer: 4, kind: 'hardware', note: 'Rigid inserts: balance and comfort untested' }));
+    P.push(part({ id: 'harness', label: 'Tether harness', geo: tetherHarness(), mat: ink, attach: 'torso', layer: 4, kind: 'hardware' }));
+    P.push(part({ id: 'waist', label: 'Waistband', geo: torsoLoft(0.82, 1.04, () => 0.02), mat: char, attach: 'root', layer: 1 }));
+    P.push(...pair('trouser', 'Wide trouser', legLoft(-0.8, (y) => 0.075 + ex + (-y) * 0.045, { power: 3 }), mat('ink', ov, false), 1, { primary: true }));
+    P.push(...pair('rail', 'Side rail seam', strap([V(0.13, -0.02, 0), V(0.16, -0.3, 0), V(0.19, -0.6, 0.01), V(0.2, -0.8, 0.01)], 0.007), steel, 2, { kind: 'hardware' }).map((q, i) => (i === 0 ? { ...q, geo: xf(q.geo.clone(), [-0.0, 0, 0], [0, 0, 0], [-1, 1, 1]).clone() } : q)));
+    P.push(part({ id: 'lens', label: 'Visor lens', geo: ew.lens, mat: { key: 'ice' }, attach: 'head', kind: 'accessory', layer: 5 }));
+    P.push(part({ id: 'frame', label: 'Visor frame', geo: ew.frame, mat: chrome, attach: 'head', kind: 'accessory', layer: 5 }));
+  } else if (variant === 1) {
+    /* L02 — AEGIS: bodysuit, pauldrons, gauntlets, chest emblem, mantle */
+    P.push(part({ id: 'suit', label: 'Bodysuit', geo: torsoLoft(0.78, 1.5, () => 0.006, { power: 2.2 }), mat: ink, attach: 'torso', layer: 1 }));
+    P.push(...arms('sleeve', 'Suit sleeve', armLoft(-0.58, () => 0.008, { power: 2.2 }), ink, 1));
+    P.push(...pair('legging', 'Suit leg', legLoft(-0.8, () => 0.008, { power: 2.2 }), ink, 1));
+    P.push(part({ id: 'cuirass', label: 'Cuirass', geo: torsoLoft(0.98, 1.44, (y) => 0.03 + (y > 1.25 ? 0.012 : 0), { power: 2.6 }), mat: ti, attach: 'torso', primary: true, layer: 2 }));
+    P.push(part({ id: 'emblem', label: 'Æ chest emblem', geo: emblemGeo(1.7), mat: chrome, attach: 'torso', layer: 4, kind: 'hardware', pos: [0, 1.27, torsoAt(1.27).rz + 0.05] }));
+    P.push(part({ id: 'pauldrons', label: 'Pauldron shells', geo: join([pauldron(-1, 0.115, 0), pauldron(1, 0.115, 0)]), mat: ti, attach: 'torso', layer: 4, kind: 'hardware', primary: true, note: 'Rigid concept shells; range-of-motion untested' }));
+    const g = gauntlet(1);
+    P.push(...arms('gaunt', 'Gauntlet', g.body, steel, 3, { primary: true, kind: 'hardware' }));
+    P.push(...arms('gauntfin', 'Gauntlet fins', g.hw, chrome, 4, { kind: 'hardware' }));
+    P.push(part({ id: 'belt', label: 'Utility belt', geo: beltGeo(), mat: mat('brushed', ov, false), attach: 'torso', layer: 4, kind: 'accessory' }));
+    P.push(...pair('thigh', 'Thigh plate', xf(rbox(0.1, 0.24, 0.012, 0.005), [0, -0.3, 0.165]), steel, 2, { kind: 'hardware' }));
+    P.push(part({ id: 'mantle', label: 'Mantle', geo: mantle(0.1, 1.2), mat: mat('reflective', ov), attach: 'root', layer: 3, sway: 0.25, primary: true }));
+    P.push(part({ id: 'lens', label: 'Visor lens', geo: ew.lens, mat: { key: 'ice' }, attach: 'head', kind: 'accessory', layer: 5 }));
+    P.push(part({ id: 'frame', label: 'Visor frame', geo: ew.frame, mat: chrome, attach: 'head', kind: 'accessory', layer: 5 }));
+  } else {
+    /* L03 — ZENITH: digital-only; floating halo, blade-wings, mantle of ice */
+    P.push(part({ id: 'suit', label: 'Bodysuit', geo: torsoLoft(0.78, 1.5, () => 0.006, { power: 2.2 }), mat: ink, attach: 'torso', layer: 1 }));
+    P.push(...arms('sleeve', 'Suit sleeve', armLoft(-0.58, () => 0.008, { power: 2.2 }), ink, 1));
+    P.push(...pair('legging', 'Suit leg', legLoft(-0.8, () => 0.008, { power: 2.2 }), ink, 1));
+    P.push(part({ id: 'mantle', label: 'Ice mantle', geo: mantle(0.3, 1.45), mat: mat('ice', ov), attach: 'root', layer: 3, sway: 0.3, primary: true }));
+    P.push(part({ id: 'emblem', label: 'Æ chest emblem', geo: emblemGeo(1.9), mat: chrome, attach: 'torso', layer: 4, kind: 'hardware', pos: [0, 1.27, torsoAt(1.27).rz + 0.05] }));
+    const blades = join([-1, 1].flatMap((sd) => Array.from({ length: 4 }, (_, i) => { const L = 1.15 - i * 0.14; const c = new THREE.ConeGeometry(0.024, L, 4); c.translate(0, L / 2, 0); return xf(c, [sd * 0.09, 1.3 - i * 0.03, -0.36], [0.18, 0, -sd * (0.4 + i * 0.22)], [1, 1, 0.3]); })));
+    P.push(part({ id: 'blades', label: 'Blade-wings', geo: blades, mat: chrome, attach: 'root', layer: 4, float: true, kind: 'accessory', sway: 0.2, note: 'Digital-only: unsupported floating geometry' }));
+    P.push(part({ id: 'halo', label: 'Halo ring', geo: join([xf(new THREE.TorusGeometry(0.28, 0.01, 8, 80), [0, 1.93, -0.08], [Math.PI / 2 - 0.15, 0, 0]), xf(new THREE.TorusGeometry(0.34, 0.004, 6, 80), [0, 1.93, -0.08], [Math.PI / 2 - 0.15, 0, 0])]), mat: chrome, attach: 'root', layer: 5, float: true, kind: 'accessory', note: 'Digital-only floating object' }));
+    P.push(part({ id: 'pauldrons', label: 'Pauldron shells', geo: join([pauldron(-1, 0.13, 0.01), pauldron(1, 0.13, 0.01)]), mat: ti, attach: 'torso', layer: 4, kind: 'hardware' }));
+    const g = gauntlet(1);
+    P.push(...arms('gaunt', 'Gauntlet', g.body, chrome, 3, { primary: true, kind: 'hardware' }));
+    P.push(...arms('gauntfin', 'Gauntlet fins', g.hw, steel, 4, { kind: 'hardware' }));
+    P.push(part({ id: 'lens', label: 'Visor lens', geo: ew.lens, mat: { key: 'ice' }, attach: 'head', kind: 'accessory', layer: 5 }));
+    P.push(part({ id: 'frame', label: 'Visor frame', geo: ew.frame, mat: chrome, attach: 'head', kind: 'accessory', layer: 5 }));
+  }
+  P.push(...boots(variant === 0 ? mat('ink', ov, false) : steel, variant === 2, variant === 0 ? 0.06 : 0.07));
+  return P;
+}
+
+/* ------------------------------------------------------------------ */
 export function buildLook(family: FamilyId, level: 1 | 2 | 3, ov: Overrides = DEFAULT_OV): Part[] {
   TINTS_CURRENT = TINTS[family];
   const v = level - 1;
@@ -515,6 +620,7 @@ export function buildLook(family: FamilyId, level: 1 | 2 | 3, ov: Overrides = DE
     case 'ananta': return ananta(v, ov);
     case 'lattice': return lattice(v, ov);
     case 'artifact': return artifact(v, ov);
+    case 'vanguard': return vanguard(v, ov);
   }
 }
 

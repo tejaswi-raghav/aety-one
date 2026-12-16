@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { LOOKS, LEVELS, assess, bomOf, familyById } from '@/lib/anatomy/looks';
 
-export const metadata: Metadata = { title: 'Manufacturing feasibility dossier — ÆTY ONE', description: 'Qualitative feasibility of all 24 ANATOMY 2100 looks, with deep-dives on three. Print-friendly.' };
+export const metadata: Metadata = { title: 'Manufacturing feasibility dossier — ÆTY ONE', description: 'Qualitative feasibility of all 27 ANATOMY 2100 looks, with deep-dives on three. Print-friendly.' };
 const DEEP = ['costal-architecture', 'meniscus-dress', 'crevasse-coat'];
 
 export default function Dossier() {

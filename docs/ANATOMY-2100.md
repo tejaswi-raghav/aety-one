@@ -1,13 +1,13 @@
 # ÆTY ONE — ANATOMY 2100 (branch `feat/anatomy-2100`)
 
-Creative redesign of the ÆTY ONE site as a fashion magazine you can enter, with a conceptual debut collection of 8 families and 24 looks, a parametric garment editor, a fictional runway city, and an institute page that states what is real.
+Creative redesign of the ÆTY ONE site as a fashion magazine you can enter, with a conceptual debut collection of 9 families and 27 looks, a parametric garment editor, a fictional runway city, and an institute page that states what is real.
 
 ## Routes
 | Route | What |
 |---|---|
 | `/` | Moodboard home, cinematic opening (once, skippable), collection index |
 | `/journal` | 8 chapters, 8 layouts |
-| `/look/[id]` | Dossier for each of 24 looks, with 7-mode 3D viewer |
+| `/look/[id]` | Dossier for each of 27 looks, with 7-mode 3D viewer |
 | `/runway` | Hyaline Concord: 7 scale stops from city to documented properties |
 | `/atelier` | ÆTY Engine: parametric editor, save/export JSON, emblem, measurement notebook |
 | `/materials` | 14 candidate materials, open questions, candidate test methods |
