@@ -16,7 +16,7 @@ Architecture: Ando, Hadid, Scarpa. Designers: Owens, van Herpen, Yamamoto, McQue
 Avoid: Blade Runner clichés, Marvel looks, neon, medieval fantasy, game UI, generic AI futurism.
 
 ## Emblem
-Founder artwork is the source. Not yet supplied to the repo. Do not redraw. Favicon = monochrome silhouette at 16px; embroidery = only simplify what cannot be stitched; no gradients, no invented strokes.
+Founder artwork supplied 17 Dec; stored at public/brand/emblem-master.webp (as supplied, 1280px). app/icon.png is a crop of it. Do not redraw. Favicon = monochrome silhouette at 16px; embroidery = only simplify what cannot be stitched; no gradients, no invented strokes.
 
 ## Missing portraits: Flow briefs (run only with credits; reset 17 Jan)
 Shared style: photorealistic editorial portrait, 1600x900, grey studio backdrop, soft key light, neutral expression, shoulders up, fictional adult, no resemblance to any real person.

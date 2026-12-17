@@ -29,12 +29,10 @@ export default function Genesis() {
             </a>
           </li>))}</ul>
       </section>
-      <section aria-labelledby="emb">
+      <section aria-labelledby="emb" className="gen-emblem">
         <h2 id="emb">THE EMBLEM</h2>
-        <p>One axis with two paired blades sweeping out from a seed: one form that divides. It uses no wings, no gender symbols and no monogram, and it is built from strokes only so it holds at small sizes and in embroidery.</p>
-        <div className="gen-mark">{[160, 64, 32, 16].map((z) => <figure key={z}><GenesisMark size={z} /><figcaption className="a2-mono">{z}px</figcaption></figure>)}
-          <figure className="inv"><GenesisMark size={64} color="#F5F6F7" /><figcaption className="a2-mono">REVERSED</figcaption></figure></div>
-        <p className="a2-mono">VECTOR ONLY. ANIMATED METAL, EMBROIDERY AND PACKAGING VERSIONS ARE NOT MADE YET.</p>
+        <img src="/brand/emblem-master.webp" alt="ÆTY ONE Genesis emblem: a liquid-chrome spire with two swept, pierced arcs, over the wordmark and GENESIS / 2100" width={1280} height={853} loading="lazy" />
+        <p className="a2-mono">FOUNDER ARTWORK, SHOWN AS SUPPLIED. NOT REDRAWN. A FLAT VECTOR MASTER AND AN EMBROIDERY VERSION ARE NOT MADE YET.</p>
       </section>
       <section aria-labelledby="state">
         <h2 id="state">WHAT EXISTS</h2>
