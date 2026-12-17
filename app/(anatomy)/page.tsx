@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 import { FAMILIES, LEVELS, looksOf } from '@/lib/anatomy/looks';
-import { Film } from '@/components/a2/film/Film';
+import { DayFilm } from '@/components/a2/day/DayFilm';
 
-export const metadata: Metadata = { title: 'ÆTY ONE — ANATOMY 2100', description: 'A fashion house from 2100: nine families, twenty-seven conceptual looks, a garment engine and an institute. Concepts only.' };
+export const metadata: Metadata = { title: 'ÆTY ONE — GENESIS / 2100', description: 'A fashion house from 2100: nine families, twenty-seven conceptual looks, a garment engine and an institute. Concepts only.' };
 
 export default function Home() {
   return (
     <>
-      <Film />
+      <DayFilm />
       <section className="a2-index" aria-labelledby="idx">
         <h2 id="idx" className="a2-sec-title">COLLECTION INDEX <span className="a2-mono">9 FAMILIES / 27 LOOKS</span></h2>
         <ol className="a2-index-list">
