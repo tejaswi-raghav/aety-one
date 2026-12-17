@@ -411,9 +411,9 @@ main:has(.a2-rw) + .a2-foot { margin-top: 0; }
 .gen-flow:empty{display:none}
 .day-plate-intro{position:absolute;inset:0;z-index:1;pointer-events:none}
 .day-plate-intro .flowv{position:absolute;inset:0;border:0}.day-plate-intro .flowv video{height:100%;aspect-ratio:auto}
-.day-clip{position:relative;align-self:flex-start;width:min(300px,52vw);margin-bottom:8px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.day-clip{position:relative;align-self:flex-start;width:min(240px,46vw);margin-bottom:16px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
 .day-clip .flowv{border:0}
-@media(min-width:1000px){.day-clip{position:absolute;right:22vw;bottom:13vh;width:min(360px,26vw);margin:0}}
+@media(min-width:1000px){.day-clip{position:fixed;right:max(24px,6vw);bottom:12vh;width:min(380px,26vw);margin:0;z-index:3}}
 
 /* ===== FUTURISM SKIN ===== */
 .a2{--hud:#a6ddf2;--hud-dim:rgba(166,221,242,.35)}
