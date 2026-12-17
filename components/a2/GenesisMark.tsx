@@ -1,6 +1,6 @@
 /**
- * GENESIS emblem. A single axis with two paired blades sweeping from a seed: one form that divides.
- * Duality, transformation, a split that is also one form. No wings, no gender symbols, no monogram.
+ * GENESIS emblem. A lens (two arcs that meet) pierced by one axis, with a seed at the centre: a form that opens and is
+ * crossed by a single line. Duality and transformation. No wings, no gender symbols, no monogram.
  * Strokes only, so it survives small sizes and embroidery.
  */
 export function GenesisMark({ size = 96, color = 'currentColor', stroke, title = 'ÆTY ONE emblem' }: { size?: number; color?: string; stroke?: number; title?: string }) {
@@ -8,12 +8,10 @@ export function GenesisMark({ size = 96, color = 'currentColor', stroke, title =
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label={title} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round">
       <title>{title}</title>
-      <path d="M50 5 V95" />
-      <path d="M50 58 C 28 54, 12 66, 10 92" />
-      <path d="M50 58 C 72 54, 88 66, 90 92" />
-      <path d="M50 74 C 38 72, 30 78, 28 92" />
-      <path d="M50 74 C 62 72, 70 78, 72 92" />
-      <circle cx="50" cy="58" r={Math.max(3, w * 0.8)} fill={color} stroke="none" />
+      {/* a lens (two arcs meeting at a seed point), pierced by one axis that starts above it and ends below it */}
+      <path d="M50 20 C 18 38, 18 62, 50 80 C 82 62, 82 38, 50 20 Z" />
+      <path d="M50 4 V96" />
+      <circle cx="50" cy="50" r={Math.max(3.5, w * 0.9)} fill={color} stroke="none" />
     </svg>
   );
 }
