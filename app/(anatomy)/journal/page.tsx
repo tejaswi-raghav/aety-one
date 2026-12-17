@@ -28,7 +28,7 @@ export default function Journal() {
             <div className="a2-chap-copy">
               <p>{f.brief}</p>
               <ul className="a2-kw">{f.keywords.map((k) => <li key={k} className="a2-mono">{k}</li>)}</ul>
-              <p className="a2-mono">CHAPTER {i + 1} OF 8 · {ls.length} LOOKS</p>
+              <p className="a2-mono">CHAPTER {i + 1} OF {FAMILIES.length} · {ls.length} LOOKS</p>
             </div>
             <div className="a2-chap-looks">
               {ls.map((l, j) => (

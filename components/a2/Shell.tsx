@@ -4,8 +4,9 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Wordmark } from './Brand';
 
 const NAV: [string, string][] = [
-  ['/genesis', 'GENESIS'], ['/journal', 'JOURNAL'], ['/runway', 'RUNWAY'], ['/atelier', 'ENGINE'], ['/materials', 'MATERIALS'], ['/jewellery', 'JEWELLERY'], ['/boutique', 'BOUTIQUE'], ['/institute', 'INSTITUTE'],
+  ['/genesis', 'GENESIS'], ['/journal', 'COLLECTIONS'], ['/runway', 'RUNWAY'], ['/boutique', 'BOUTIQUE'], ['/atelier', 'ATELIER'],
 ];
+const MORE: [string, string][] = [['/jewellery', 'JEWELLERY'], ['/materials', 'MATERIALS'], ['/institute', 'INSTITUTE'], ['/brand', 'BRAND']];
 
 export function Shell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
@@ -31,8 +32,8 @@ export function Shell({ children }: { children: ReactNode }) {
       {open && (
         <div id="a2-menu" className="a2-menu">
           {NAV.map(([h, l], i) => <a key={h} href={h} onClick={() => setOpen(false)}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a>)}
-          <a href="/brand" onClick={() => setOpen(false)}><small>08</small>BRAND</a>
-          <a href="/cart" onClick={() => setOpen(false)}><small>09</small>BAG ({count})</a>
+          {MORE.map(([h, l], i) => <a key={h} href={h} onClick={() => setOpen(false)}><small>{String(NAV.length + i + 1).padStart(2, '0')}</small>{l}</a>)}
+          <a href="/cart" onClick={() => setOpen(false)}><small>{String(NAV.length + MORE.length + 1).padStart(2, '0')}</small>BAG ({count})</a>
         </div>
       )}
       <main id="main">{children}</main>

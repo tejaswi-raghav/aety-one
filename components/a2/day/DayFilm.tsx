@@ -6,11 +6,11 @@ import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { usePrefersReducedMotion } from '../LookStage';
 import { webglOk } from '../three/LookCanvas';
 import { FILM } from '../film/state';
-import { CAST } from '@/lib/genesis/cast';
 import { GenesisMark } from '../GenesisMark';
 import { CH_P, CHAPTERS, NAMES } from './dayData';
 import { FlowVideo } from '../FlowMedia';
 import { CHAPTER_MEDIA, FLOW } from '@/lib/genesis/media';
+import { DayStatic } from './DayStatic';
 
 const DayScene = dynamic(() => import('./DayScene').then((m) => m.DayScene), { ssr: false });
 const HOURS = [7, 10, 14, 17, 20, 24];
@@ -50,11 +50,11 @@ export function DayFilm() {
   const goto = (p: number) => { const el = film.current!; scrollTo({ top: el.offsetTop + p * (el.offsetHeight - innerHeight), behavior: reduced ? 'auto' : 'smooth' }); };
 
   if (gl === null) return <div className="film-boot a2-mono">TRAVELLING…</div>;
-  if (reduced || !gl) return <DayStatic why={reduced ? 'reduced' : 'nogl'} />;
+  if (reduced || !gl) return <DayStatic reduced={reduced} />;
   return (
     <div className="film day" ref={film}>
       <div className="film-stick" ref={root}>
-        <Canvas key={lite ? 'l' : 'h'} className="film-canvas" dpr={lite ? 1 : [1, 1.5]} camera={{ position: [0, 60, 4], fov: 40, near: 0.05, far: 300 }} gl={{ antialias: !lite, powerPreference: 'high-performance', preserveDrawingBuffer: true }} role="img" aria-label="A real-time 3D city in the year 2100, driven by scroll">
+        <Canvas key={lite ? 'l' : 'h'} className="film-canvas" dpr={lite ? 1 : [1, 1.5]} camera={{ position: [0, 60, 4], fov: 40, near: 0.05, far: 300 }} gl={{ antialias: !lite, powerPreference: 'high-performance', preserveDrawingBuffer: true }} onCreated={({ gl: r }) => { r.domElement.addEventListener('webglcontextlost', (e) => { e.preventDefault(); setGl(false); }); }} role="img" aria-label="A real-time 3D city in the year 2100, driven by scroll">
           <Suspense fallback={null}><DayScene lite={lite} inspect={inspect} /></Suspense>
         </Canvas>
         <div className="day-plate-intro" data-r="0,0.005,0.05,0.095" aria-hidden="true"><FlowVideo src={FLOW.plate('transition')} label="AI-GENERATED CONCEPT FILM · THE JUMP TO 2100" /></div>
@@ -64,7 +64,7 @@ export function DayFilm() {
           <div className="day-clock a2-mono" aria-hidden="true"><span data-clock /> <em>2100 AD</em></div>
           <nav className="film-ch" aria-label="Chapters">{CHAPTERS.map((c, i) => <button key={c.t} data-ch={i} onClick={() => goto(CH_P[i])} aria-label={`${c.t}, ${c.name}`}><span>{c.t}</span><em>{c.name}</em></button>)}</nav>
           <button className="film-skip a2-btn" onClick={() => goto(1)}>SKIP FILM ⏭</button>
-          <p className="day-note a2-mono">REAL-TIME 3D CONCEPT. BODIES ARE PLACEHOLDERS: NO DIGITAL-HUMAN LIKENESSES EXIST YET.</p>
+          <p className="day-note a2-mono">REAL-TIME 3D CONCEPT · FILMS AND FACES ARE FICTIONAL AND AI-GENERATED</p>
         </div>
         <section className="fc day-open" data-r="0,0.01,0.06,0.1" aria-label="Opening: from 2026 to 2100">
           <p className="a2-mono">ÆTY ONE · GENESIS / 2100</p><div className="day-year" data-year>2026</div><p className="film-line">THE SECOND BEGINNING OF HUMANITY.</p><p className="a2-mono film-hint">SCROLL ↓ TO TRAVEL FORWARD</p>
@@ -82,17 +82,6 @@ export function DayFilm() {
           <ul className="portals"><li><a href="/genesis"><b>THE GENESIS CAST</b><small>Eight people, written down</small></a></li><li><a href="/runway"><b>THE RUNWAY</b><small>Walk it in 3D</small></a></li><li><a href="/boutique"><b>THE BOUTIQUE</b><small>DROP 01 is on sale</small></a></li><li><a href="/institute"><b>THE INSTITUTE</b><small>What is real and what is not</small></a></li></ul>
         </section>
       </div>
-    </div>
-  );
-}
-
-function DayStatic({ why }: { why: 'reduced' | 'nogl' }) {
-  return (
-    <div className="film-static">
-      <header><p className="a2-mono">ÆTY ONE · GENESIS / 2100</p><h1 className="film-h">24 HOURS<br />IN 2100.</h1>
-        <p className="a2-note">{why === 'reduced' ? 'Reduced motion is on, so the scroll film is replaced by this still version.' : 'WebGL is unavailable here, so the 3D film is replaced by this still version.'}</p></header>
-      <ol className="day-static">{CHAPTERS.map((c) => <li key={c.t}><span className="a2-mono">{c.t}</span><h2>{c.name}</h2><p>{c.line}</p><p className="a2-mono">{c.cast.map((id) => NAMES[id]).join(' · ')}</p><a className="a2-btn" href={c.href}>{c.cta} →</a></li>)}</ol>
-      <p className="a2-note">The cast: {CAST.map((c) => c.name).join(', ')}. No portraits or films of them exist yet.</p>
     </div>
   );
 }

@@ -14,3 +14,14 @@ export const CHAPTER_MEDIA: ({ plate?: ReturnType<typeof FLOW.plate>; clip?: str
   { plate: FLOW.plate('runway'), clip: FLOW.clip('lilith'), who: 'LILITH' },
 ];
 export const AI_LABEL = 'AI-GENERATED CONCEPT FILM · GOOGLE FLOW';
+/** First-frame stills extracted from the Flow clips, so something shows before (or without) video. */
+export const poster = (k: string) => `/flow/poster-${k}.jpg`;
+/** Full-bleed footage per 24-hours chapter, used by the no-WebGL / reduced-motion layout. `k` is the poster+clip key. */
+export const STATIC_BG: { k: string; src: string; label: string; pos?: string }[] = [
+  { k: 'adaem', src: FLOW.clip('adaem'), label: 'AI-GENERATED CONCEPT FILM · ADÆM', pos: '50% 30%' },
+  { k: 'evae', src: FLOW.clip('evae'), label: 'AI-GENERATED CONCEPT FILM · EVÆ', pos: '50% 30%' },
+  { k: 'kaein', src: FLOW.clip('kaein'), label: 'AI-GENERATED CONCEPT FILM · KÆIN', pos: '50% 35%' },
+  { k: 'glasshouse', src: FLOW.plate('glasshouse'), label: 'AI-GENERATED CONCEPT FILM · THE FLAGSHIP INTERIOR' },
+  { k: 'lucael', src: FLOW.clip('lucael'), label: 'AI-GENERATED CONCEPT FILM · LUCÆL', pos: '50% 30%' },
+  { k: 'lilith', src: FLOW.clip('lilith'), label: 'AI-GENERATED CONCEPT FILM · LILITH', pos: '50% 30%' },
+];
