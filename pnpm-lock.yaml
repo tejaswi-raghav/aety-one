@@ -11,6 +11,9 @@ importers:
       '@base-ui/react':
         specifier: 1.7.0
         version: 1.7.0(@date-fns/tz@1.5.0)(@types/react@19.2.14)(date-fns@4.1.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@fontsource-variable/bodoni-moda':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource-variable/inter-tight':
         specifier: ^5.3.1
         version: 5.3.1
@@ -559,6 +562,9 @@ packages:
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
+
+  '@fontsource-variable/bodoni-moda@5.3.1':
+    resolution: {integrity: sha512-EqTx5JD+f4foczINhaKWY4JyuPsrQh6O4cpnDXcIoWR65OI/R0ApYGBOBZsx5eAe0fdg6rnlk3OKvRR76aSdPg==}
 
   '@fontsource-variable/inter-tight@5.3.1':
     resolution: {integrity: sha512-+MF6IfFFDb20tp/oy9Cux6tGv363Li5ctAYrEuSiJHvyTDF18fWzBKRDBfCpo1XYe9qYo3KA3zjJT0q6xP5X9g==}
@@ -4400,6 +4406,8 @@ snapshots:
       react-dom: 19.2.6(react@19.2.6)
 
   '@floating-ui/utils@0.2.12': {}
+
+  '@fontsource-variable/bodoni-moda@5.3.1': {}
 
   '@fontsource-variable/inter-tight@5.3.1': {}
 
