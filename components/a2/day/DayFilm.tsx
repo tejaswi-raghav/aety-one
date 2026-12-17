@@ -9,6 +9,8 @@ import { FILM } from '../film/state';
 import { CAST } from '@/lib/genesis/cast';
 import { GenesisMark } from '../GenesisMark';
 import { CH_P, CHAPTERS, NAMES } from './dayData';
+import { FlowVideo } from '../FlowMedia';
+import { CHAPTER_MEDIA, FLOW } from '@/lib/genesis/media';
 
 const DayScene = dynamic(() => import('./DayScene').then((m) => m.DayScene), { ssr: false });
 const HOURS = [7, 10, 14, 17, 20, 24];
@@ -55,6 +57,7 @@ export function DayFilm() {
         <Canvas key={lite ? 'l' : 'h'} className="film-canvas" dpr={lite ? 1 : [1, 1.5]} camera={{ position: [0, 60, 4], fov: 40, near: 0.05, far: 300 }} gl={{ antialias: !lite, powerPreference: 'high-performance', preserveDrawingBuffer: true }} role="img" aria-label="A real-time 3D city in the year 2100, driven by scroll">
           <Suspense fallback={null}><DayScene lite={lite} inspect={inspect} /></Suspense>
         </Canvas>
+        <div className="day-plate-intro" data-r="0,0.005,0.05,0.095" aria-hidden="true"><FlowVideo src={FLOW.plate('transition')} label="AI-GENERATED CONCEPT FILM · THE JUMP TO 2100" /></div>
         <div className="film-flash" data-flash aria-hidden="true" style={{ background: '#f5f6f7' }} />
         <div className="film-ui">
           <div className="film-bar" aria-hidden="true"><i data-bar /></div>
@@ -67,7 +70,8 @@ export function DayFilm() {
           <p className="a2-mono">ÆTY ONE · GENESIS / 2100</p><div className="day-year" data-year>2026</div><p className="film-line">THE SECOND BEGINNING OF HUMANITY.</p><p className="a2-mono film-hint">SCROLL ↓ TO TRAVEL FORWARD</p>
         </section>
         {CHAPTERS.map((c, i) => (
-          <section key={c.t} className="fc day-ch" data-r={`${CH_P[i] - 0.06},${CH_P[i] - 0.03},${CH_P[i] + 0.03},${CH_P[i] + 0.06}`} aria-label={`${c.t}, ${c.name}`}>
+          <section key={c.t} className={`fc day-ch${i >= 4 ? " night" : ""}`} data-r={`${CH_P[i] - 0.06},${CH_P[i] - 0.03},${CH_P[i] + 0.03},${CH_P[i] + 0.06}`} aria-label={`${c.t}, ${c.name}`}>
+            {CHAPTER_MEDIA[i]?.clip && <div className="day-clip"><FlowVideo src={CHAPTER_MEDIA[i]!.clip!} label={`AI-GENERATED CONCEPT FILM · ${CHAPTER_MEDIA[i]!.who}`} /></div>}
             <p className="a2-mono">{c.t} · {String(i + 1).padStart(2, '0')} / 06</p><h2 className="film-h sm">{c.name}</h2><p className="day-line">{c.line}</p>
             <p className="a2-mono day-cast">{c.cast.map((id) => NAMES[id]).join(' · ')}</p>
             <a className="a2-btn solid" href={c.href}>{c.cta} →</a>

@@ -3,6 +3,8 @@ import { notFound } from 'next/navigation';
 import { CAST, castById } from '@/lib/genesis/cast';
 import { lookById } from '@/lib/anatomy/looks';
 import { ASSETS } from '@/lib/genesis/registry';
+import { FlowImage, FlowVideo } from '@/components/a2/FlowMedia';
+import { FLOW } from '@/lib/genesis/media';
 
 export function generateStaticParams() { return CAST.map((c) => ({ id: c.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> { const c = castById((await params).id); return { title: c ? `${c.name} — GENESIS / 2100` : 'Not found' }; }
@@ -18,6 +20,7 @@ export default async function CastPage({ params }: { params: Promise<{ id: strin
       <div className="gen-plate" role="img" aria-label={`Portrait placeholder for ${c.name}. No portrait has been generated.`} style={{ background: `linear-gradient(135deg, ${c.palette[0][1]}, ${c.palette[2][1]})` }}>
         <span className="a2-mono">PORTRAIT NOT GENERATED</span><b>{c.name}</b><small>{portrait.note}</small>
       </div>
+      <div className="gen-flow"><FlowImage src={FLOW.portrait(c.id)} alt={`AI-generated portrait of ${c.name}, an original fictional adult`} /><FlowVideo src={FLOW.clip(c.id)} label={`AI-GENERATED CONCEPT FILM · ${c.name}`} /></div>
       <dl className="gen-facts">
         {row('AGE', c.age)}{row('HEIGHT', c.height)}{row('SKIN', c.skin)}{row('BUILD', c.build)}{row('GENDER EXPRESSION', c.expression)}{row('CULTURAL INFLUENCES', c.culture)}
         {row('HAIR', c.hair)}{row('EYES', c.eyes)}{row('PROPORTIONS', c.proportions)}{row('MOVEMENT', c.movement)}{row('VOICE', c.voice)}{row('PERSONALITY', c.personality)}
