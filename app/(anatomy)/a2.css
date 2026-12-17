@@ -467,3 +467,5 @@ main:has(.a2-rw) + .a2-foot { margin-top: 0; }
 .cg-dossier{margin-top:40px;border-top:1px solid var(--mercury);padding-top:16px}.cg-dossier summary{cursor:pointer;font:500 12px var(--a2-mono,monospace);letter-spacing:.14em}
 @media(max-width:800px){.cg-hero{grid-template-columns:1fr}}
 .gen-emblem img{width:100%;max-width:960px;height:auto;display:block;margin:20px 0}
+
+.gen-face{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 25%;margin-bottom:.75rem}
