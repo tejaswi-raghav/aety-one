@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { RunwayClient } from '@/components/a2/RunwayClient';
+import { RunwayExperience } from '@/components/a2/RunwayExperience';
 
-export const metadata: Metadata = { title: 'Runway of 2100 — ÆTY ONE', description: 'A fictional city, a runway and seven scales of inspection, from civilisation to documented properties.' };
-export default function Runway() { return <RunwayClient />; }
+export const metadata: Metadata = { title: 'Runway of 2100 — ÆTY ONE', description: 'Watch the show, or inspect the creation in seven scales.' };
+export default function Runway() { return <RunwayExperience />; }

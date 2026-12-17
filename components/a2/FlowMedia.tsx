@@ -15,13 +15,13 @@ export function useExists(src: string | undefined) {
   return ok;
 }
 
-export function FlowVideo({ src, label = AI_LABEL, className = '', active = true }: { src: string; label?: string; className?: string; active?: boolean }) {
+export function FlowVideo({ src, label = AI_LABEL, className = '', active = true, poster }: { src: string; label?: string; className?: string; active?: boolean; poster?: string }) {
   const ok = useExists(src); const reduced = usePrefersReducedMotion(); const ref = useRef<HTMLVideoElement>(null);
   useEffect(() => { const v = ref.current; if (!v) return; if (active && !reduced) v.play().catch(() => {}); else v.pause(); }, [active, reduced, ok]);
   if (!ok) return null;
   return (
     <figure className={`flowv ${className}`}>
-      <video ref={ref} src={src} muted loop playsInline preload="metadata" controls={reduced} aria-label={label} />
+      <video ref={ref} src={src} poster={poster} muted loop playsInline preload="metadata" controls={reduced} aria-label={label} />
       <figcaption className="a2-mono">{label}</figcaption>
     </figure>
   );
