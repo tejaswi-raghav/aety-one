@@ -15,7 +15,7 @@ export default function Genesis() {
         <h1>{CAMPAIGN.title}</h1>
         <p className="gen-sub">{CAMPAIGN.subtitle}</p>
         <p className="gen-lines">{CAMPAIGN.lines.map((l) => <span key={l}>{l}</span>)}<b>{CAMPAIGN.sign}</b></p>
-        <p className="a2-warn">The Genesis Cast are original fictional adults, loosely inspired by ancient archetypes. They are not religious figures and not any real person. No portrait or film of them has been generated yet: what exists is the written identity of each, and the clothes they wear.</p>
+        <p className="a2-warn">The Genesis Cast are original fictional adults, AI-generated, not any real person and not religious figures. Films exist for five of the eight; portraits and the other three films are still to come.</p>
       </header>
       <section aria-labelledby="cast">
         <h2 id="cast">THE GENESIS CAST</h2>
