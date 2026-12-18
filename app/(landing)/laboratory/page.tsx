@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { has } from '@/lib/world/assets';
+import { LabPlate } from '@/components/world/LabPlate';
 import { LandingNav } from '../LandingNav';
 
 export const metadata: Metadata = { title: 'The laboratory: ÆTY ONE', description: 'How a garment that does not exist yet is imagined, cut and fitted.' };
@@ -16,13 +17,13 @@ const STAGES = [
 export default function Laboratory() {
   return (
     <main id="main" className="lb">
-      <LandingNav blend />
+      <LandingNav />
       <header className="lb-intro"><h1>Nothing here has been made.</h1><p>This is how it would be. Six stages, each with its own room, between a sketch and a person wearing the result.</p></header>
       <ol className="lb-stages">
         {STAGES.map(([f, n, d], i) => { const src = `/lab/${f}.webp`; const ok = has(src); return (
           <li key={f} className={`lb-s lb-v${i % 3}`}>
             <span className="lb-n" aria-hidden="true" data-n={String(i + 1).padStart(2, '0')} />
-            <figure>{ok ? <img src={src} alt={`${n}: an AI-generated image of the stage`} loading="lazy" /> : <div className="lb-empty"><p>{n}<br />Not yet photographed</p></div>}</figure>
+            <figure>{ok ? <img src={src} alt={`${n}: an AI-generated image of the stage`} loading="lazy" /> : <LabPlate stage={f} />}</figure>
             <div className="lb-t"><h2>{n}</h2><p>{d}</p></div>
           </li>); })}
       </ol>

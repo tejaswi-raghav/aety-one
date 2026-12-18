@@ -3,112 +3,6 @@
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 
-.rm { background: var(--rbg); color: var(--rink); min-height: 100svh; --disp: 'Inter Tight Variable', 'Inter Tight', Arial, sans-serif; }
-.rm .lp-links a, .rm .lp-menu { color: var(--rink); }
-.rm .lp-emblem img { filter: none; }
-.rm-enc { position: relative; height: 100svh; min-height: 560px; overflow: hidden; }
-.rm-set { position: absolute; inset: 0; }
-.rm-set img, .rm-set svg { width: 100%; height: 100%; object-fit: cover; display: block; }
-.rm-fig { position: absolute; object-fit: cover; max-width: none; }
-.rm-name { position: absolute; z-index: 5; font-family: var(--disp); font-weight: 250; text-transform: uppercase; letter-spacing: -.055em; line-height: .8; margin: 0; font-size: clamp(64px, 15vw, 280px); color: var(--rink); }
-.rm-cap { position: absolute; z-index: 6; left: var(--gut); bottom: 22px; font-size: 12px; color: var(--rhush); max-width: 60ch; }
-.rm-busy { position: absolute; z-index: 5; right: var(--gut); bottom: 8vh; font-size: clamp(18px, 2vw, 28px); font-weight: 300; letter-spacing: -.02em; max-width: 14ch; text-align: right; }
-
-/* ADÆM is seen from below: the camera sits at his knees and the room rises over him. */
-.rm-adaem .rm-fig { left: 50%; transform: translateX(-50%); bottom: -3svh; height: 112svh; width: auto; aspect-ratio: 4/5; max-width: none; }
-.rm-adaem .rm-name { left: var(--gut); bottom: 6svh; color: #e8e4db; text-shadow: 0 2px 40px rgba(0,0,0,.35); }
-.rm-adaem .rm-cap { left: auto; right: var(--gut); color: #9299a1; }
-
-/* EVÆ is discovered through translucent membranes that thin toward the right. */
-.rm-evae .rm-fig { right: 6vw; bottom: 0; height: 92svh; width: auto; aspect-ratio: 4/5; max-width: 90vw; }
-.rm-evae .rm-name { left: var(--gut); bottom: 12svh; }
-.rm-film { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
-.rm-film i { position: absolute; top: 0; bottom: 0; backdrop-filter: blur(14px) saturate(1.1); background: linear-gradient(90deg, rgba(166, 221, 242, .22), rgba(221, 211, 194, .06)); border-left: 1px solid rgba(25, 27, 25, .12); }
-.rm-film i:nth-child(1) { left: 34%; width: 26%; }
-.rm-film i:nth-child(2) { left: 52%; width: 18%; backdrop-filter: blur(8px); }
-.rm-film i:nth-child(3) { left: 66%; width: 8%; backdrop-filter: blur(3px); }
-
-/* LILITH is met face to face. Nothing else is on the first screen. */
-.rm-lilith .rm-fig { inset: 0; width: 100%; height: 100%; object-position: 50% 16%; }
-.rm-lilith .rm-name { left: 50%; transform: translateX(-50%); bottom: 4.5svh; font-size: clamp(18px, 1.8vw, 26px); letter-spacing: .02em; font-weight: 350; color: #e8e4db; }
-.rm-lilith .rm-cap { display: none; }
-
-/* LUCÆL is first met through glare; the visitor can lower the light. */
-.rm-lamp { position: absolute; inset: 0; }
-.rm-lucael .rm-fig { inset: 0; width: 100%; height: 100%; object-position: 50% 24%; }
-.rm-glare { position: absolute; inset: 0; z-index: 3; background: linear-gradient(180deg, #fff 0 22%, rgba(255, 255, 255, .86) 34%, rgba(255, 255, 255, .5) 44%, rgba(255, 255, 255, .86) 56%, #fff 70%); transition: opacity .7s; }
-.rm-glare { opacity: var(--lux, 1); }
-.rm-lamp.down .rm-glare, .rm-lamp.down .rm-fig { transition: opacity 1.6s cubic-bezier(.2, .7, .2, 1), filter 1.6s cubic-bezier(.2, .7, .2, 1); }
-.rm-lamp.up .rm-glare, .rm-lamp.up .rm-fig { transition: opacity .25s ease, filter .25s ease; }
-.rm-lucael .rm-fig { filter: blur(calc(var(--lux, 1) * 9px)) brightness(calc(1 + var(--lux, 1) * .5)); }
-.rm-lucael .rm-name { right: var(--gut); bottom: 9svh; font-size: clamp(54px, 11vw, 200px); }
-.rm-dim { position: absolute; z-index: 7; left: var(--gut); top: 50%; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--rink); }
-.rm-dim input { width: min(220px, 40vw); accent-color: var(--rink); cursor: pointer; }
-.rm-dim input:focus-visible { outline: 2px solid var(--rink); outline-offset: 6px; }
-@media (prefers-reduced-motion: reduce) { .rm-lamp .rm-glare, .rm-lamp .rm-fig { transition: none !important; } }
-
-/* KÆIN is encountered in motion: wide, cropped, the name running off the frame. */
-.rm-kaein .rm-fig { left: -8vw; top: 0; width: 120vw; height: 100%; object-position: 50% 28%; }
-.rm-kaein .rm-cap { display: none; }
-.rm-kaein .rm-name { left: -1.2vw; bottom: -1.4svh; font-size: clamp(90px, 24vw, 460px); color: #e8e4db; letter-spacing: -.07em; }
-.rm-kaein .rm-enc::after { content: ''; position: absolute; inset: 0; z-index: 3; background: repeating-linear-gradient(0deg, transparent 0 46px, rgba(232, 228, 219, .07) 46px 47px); pointer-events: none; }
-
-/* ÆBEL is close and naturally lit: a small frame, a window's light, a letter set beside it. */
-.rm-aperture { position: absolute; z-index: 2; left: 58vw; top: 9svh; width: clamp(210px, 25vw, 400px); height: 76svh; clip-path: polygon(50% 0, 66% 5%, 82% 15%, 94% 31%, 100% 50%, 100% 100%, 0 100%, 0 50%, 6% 31%, 18% 15%, 34% 5%); background: #1b0d10; }
-.rm-aperture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% 14%; transform: scale(1.12); transform-origin: 40% 30%; filter: sepia(.28) saturate(.85) brightness(.82); }
-.rm-aperture i { position: absolute; z-index: 1; background: #3b1a1f; }
-.rm-aperture i:nth-of-type(1), .rm-aperture i:nth-of-type(2) { display: none; } .rm-aperture i:nth-of-type(3) { left: 0; right: 0; top: 80%; height: 6px; }
-.rm-shaft { position: absolute; z-index: 4; left: 8vw; right: 10vw; top: 0; bottom: 0; background: linear-gradient(104deg, transparent 22%, rgba(255, 214, 160, .20) 44%, rgba(255, 214, 160, .05) 62%, transparent 76%); mix-blend-mode: screen; pointer-events: none; }
-.rm-aebel .rm-name { left: var(--gut); bottom: 9svh; font-size: clamp(26px, 3.4vw, 54px); font-weight: 300; letter-spacing: -.03em; text-transform: none; }
-.rm-aebel .rm-cap { left: var(--gut); bottom: 22px; }
-.rm-ring { padding: 4svh var(--gut) 8svh; display: grid; gap: 8px; font-size: 14px; background: var(--nbg, inherit); }
-.rm-ring a { border-bottom: 1px solid currentColor; width: fit-content; padding-bottom: 2px; } .rm-ring span { opacity: .85; max-width: 52ch; }
-
-/* SOPHIÆ is already engaged with something else when we arrive. */
-.rm-sophiae .rm-name { left: var(--gut); top: 18svh; font-size: clamp(48px, 8vw, 150px); }
-
-/* ÆNOCH is distant: a very large white room and a very small name. */
-.rm-aenoch .rm-name { left: 50%; transform: translateX(-50%); bottom: 10svh; font-size: clamp(22px, 2.4vw, 36px); letter-spacing: .01em; font-weight: 300; }
-
-/* below the first encounter */
-.rm-body { padding: 16svh var(--gut) 10svh; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; row-gap: 12svh; }
-.rm-col { grid-column: 2 / 8; }
-.rm-epi { font-size: 15px; color: var(--rhush); margin-bottom: 24px; }
-.rm-why { font-size: clamp(24px, 2.8vw, 44px); font-weight: 300; letter-spacing: -.03em; line-height: 1.15; max-width: 24ch; }
-.rm-line { margin-top: 32px; font-size: 16px; line-height: 1.5; max-width: 38ch; color: var(--rhush); }
-.rm-reel { grid-column: 1 / 13; margin: 0; }
-.rm-reel video { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; background: #000; display: block; }
-.rm-reel figcaption { margin-top: 10px; font-size: 12px; color: var(--rhush); }
-.rm-wear { grid-column: 5 / 13; }
-.rm-wear h2 { font-family: var(--disp); font-weight: 250; font-size: clamp(30px, 3.4vw, 56px); letter-spacing: -.04em; margin-bottom: 14px; }
-.rm-wear > p:not(.fine) { max-width: 52ch; line-height: 1.5; margin-bottom: 28px; }
-.rm-wear ul { list-style: none; margin: 0 0 14px; padding: 0; display: flex; gap: 20px; }
-.rm-wear li { flex: 1; min-width: 0; }
-.rm-wear li a { display: block; }
-.rm-wear li img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: rgba(128, 128, 128, .15); }
-.rm-wear li span { display: block; margin-top: 8px; font-size: 14px; }
-.rm-rel { grid-column: 2 / 9; display: grid; gap: 10px; font-size: 17px; line-height: 1.45; }
-.rm-rel a { border-bottom: 1px solid currentColor; }
-.rm-dossier { grid-column: 2 / 9; font-size: 14px; }
-.rm-dossier summary { cursor: pointer; }
-.rm-dossier dl { margin: 18px 0 0; display: grid; gap: 10px; }
-.rm-dossier dt { color: var(--rhush); font-size: 12px; }
-.rm-dossier dd { margin: 0; }
-.rm-body .fine { grid-column: 2 / 10; color: var(--rhush); }
-.rm-next { display: grid; gap: 12px; padding: 20svh var(--gut) 14svh; background: var(--nbg); color: var(--nink); }
-.rm-next-n { font-family: var(--disp); font-weight: 250; text-transform: uppercase; letter-spacing: -.055em; line-height: .85; font-size: clamp(60px, 13vw, 240px); }
-.rm a.rm-next { color: var(--nink); } .rm .rm-next .fine { color: var(--nink); opacity: .85; }
-
-@media (max-width: 860px) {
-  .rm-body { display: block; padding-top: 10svh; } .rm-body > * { margin-bottom: 8svh; }
-  .rm-adaem .rm-fig { height: 130svh; bottom: -4svh; }
-  .rm-evae .rm-fig { right: 0; height: 80svh; }
-  .rm-evae .rm-film i:nth-child(1) { left: 10%; width: 40%; } .rm-evae .rm-film i:nth-child(2) { left: 44%; } .rm-evae .rm-film i:nth-child(3) { left: 66%; }
-  .rm-kaein .rm-fig { width: 170vw; left: -40vw; }
-    .rm-wear ul { flex-direction: column; } .rm-wear li { display: block; }
-  .rm-dim { top: 44%; }
-}
-
 /* THE CEREMONY: a screening room */
 .cer { position: relative; min-height: 100svh; background: #140d10; color: #e8dfd6; display: grid; grid-template-rows: 1fr auto auto auto; padding: 0 var(--gut) 5svh; overflow: hidden; }
 .cer-room { position: absolute; inset: 0; background: radial-gradient(70% 55% at 50% 38%, rgba(112, 46, 56, .55), transparent 70%), linear-gradient(180deg, #140d10 60%, #0b0709); }
@@ -288,9 +182,6 @@ html:has(.a2):has(.at), body:has(.a2):has(.at) { background: #c6c9c7; }
 .rmap-note { position: absolute; bottom: 22px; left: var(--gut); font-size: 12px; opacity: .85; }
 @media (max-width: 860px) { .lp-map-btn { margin-right: 18px; } }
 
-/* room small print is set in the room's own quiet colour, never faded by opacity */
-.rm .fine, .rm figcaption, .rm .rm-line, .rm .rm-epi, .rm .rm-cap { opacity: 1; color: var(--rhush); }
-.rm .rm-next .fine { color: var(--nink); }
 .lb .lp-links a, .lb .lp-menu, .lb .lp-map-btn, .at .lp-links a, .at .lp-menu, .at .lp-map-btn { color: #1d2421; }
 .lb .fine, .at .fine { color: #2f3834; }
 .lb-n { color: #2c3a34; }
@@ -299,8 +190,5 @@ html:has(.a2):has(.at), body:has(.a2):has(.at) { background: #c6c9c7; }
 .ar-empty { opacity: 1; border-color: currentColor; }
 .lb .fine, .lb-tools .fine, .lb p.fine { color: #1d2421 !important; opacity: 1 !important; }
 
-@media (max-width: 860px) {
-  .rm-aperture { left: 22vw; top: 11svh; width: 62vw; height: 58svh; }
-  .rmap svg { width: 100vw; margin: 0 -4vw; } .rmap svg text { font-size: 15px; } .rmap svg text:nth-of-type(even) { font-size: 12px; }
-  .rm-aebel .rm-name { bottom: 14svh; }
+@media (max-width: 860px) {  .rmap svg { width: 100vw; margin: 0 -4vw; } .rmap svg text { font-size: 15px; } .rmap svg text:nth-of-type(even) { font-size: 12px; }
 }

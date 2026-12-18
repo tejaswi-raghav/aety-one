@@ -47,9 +47,9 @@ export function Hall({ bays }: { bays: Bay[] }) {
             {b.kind === 'empty' ? (
               <div className="bay-void"><p className="bay-name">{b.name}</p><p className="fine">Not yet photographed.</p></div>
             ) : (
-              <a href={`/genesis/${b.id}`} className="bay-link" aria-label={`${b.name}, ${b.epithet}`}>
+              <a href={`/genesis/${b.id}`} className="bay-link">
                 <img data-tone="light" src={b.img} alt={b.alt} style={{ objectPosition: b.pos }} loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
-                <span className="bay-name" aria-hidden="true" style={{ viewTransitionName: `n-${b.id}` } as React.CSSProperties}>{b.name}</span>
+                <span className="bay-name" style={{ viewTransitionName: `n-${b.id}` } as React.CSSProperties}>{b.name}</span>
                 <span className="bay-epi">{b.epithet}</span>
               </a>
             )}
