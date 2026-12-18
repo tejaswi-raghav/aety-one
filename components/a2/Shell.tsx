@@ -4,7 +4,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Wordmark } from './Brand';
 
 const NAV: [string, string][] = [
-  ['/genesis', 'GENESIS'], ['/journal', 'COLLECTIONS'], ['/runway', 'RUNWAY'], ['/boutique', 'BOUTIQUE'], ['/atelier', 'ATELIER'],
+  ['/genesis', 'INHABITANTS'], ['/archives', 'ARCHIVES'], ['/runway', 'CEREMONY'], ['/gallery', 'GALLERY'], ['/laboratory', 'LABORATORY'], ['/boutique', 'BOUTIQUE'],
 ];
 const MORE: [string, string][] = [['/jewellery', 'JEWELLERY'], ['/materials', 'MATERIALS'], ['/institute', 'INSTITUTE'], ['/brand', 'BRAND']];
 

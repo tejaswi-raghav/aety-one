@@ -31,7 +31,6 @@ export function Ceremony({ walkers, hall }: { walkers: Walker[]; hall: { src: st
       <div className="cer-now">
         <p className="cer-role">{w ? w.role : 'Before the first walker'}</p>
         <h1 className="cer-name">{w ? w.name : 'The ceremony'}</h1>
-        {w && <p className="cer-room">{w.room}</p>}
       </div>
       <ol className="cer-order" aria-label="Running order">
         {hall && <li><button className={i === -1 ? 'on' : ''} aria-current={i === -1 ? 'step' : undefined} onClick={() => go(-1)}>The hall</button></li>}

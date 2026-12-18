@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-const LINKS: [string, string][] = [['/genesis', 'Inhabitants'], ['/philosophy', 'Philosophy'], ['/runway', 'Ceremony'], ['/journal', 'Collections'], ['/boutique', 'Boutique'], ['/atelier', 'Atelier']];
+const LINKS: [string, string][] = [['/genesis', 'Inhabitants'], ['/archives', 'Archives'], ['/runway', 'Ceremony'], ['/gallery', 'Gallery'], ['/laboratory', 'Laboratory'], ['/philosophy', 'Philosophy'], ['/boutique', 'Boutique']];
 
 export function LandingNav({ blend = false, adaptive = false }: { blend?: boolean; adaptive?: boolean }) {
   const [open, setOpen] = useState(false);
