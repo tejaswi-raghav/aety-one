@@ -27,6 +27,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Muted grey wall #C9CCCB, natural skin, wardrobe per spec.
 - **Character / reference:** Attach public/flow/portrait-lilith.webp for lighting and grade ONLY (not the face). Identity comes from the written spec below.
 - **Placement:** Hall of Inhabitants bay, /genesis/sophiae, Ceremony cast list.
+- **Attach before generating:** None (text only). Once approved it becomes the identity reference for every later image of this person.
 - **Prompt:**
 
 > Studio portrait, shoulders up, of SOPHIÆ, a fictional adult aged 41: Warm medium-brown with olive undertone; Soft, mid-height, a heavier build; Round-oval face, high forehead; Strong, expressive eyebrows; Deep-set dark eyes behind glasses; A direct, wry mouth; Silver at the temples she does not cover; hair: Black with silver, a low knot; eyes: Dark brown. Wardrobe: charcoal tailored jacket, round glasses. Plain grey studio backdrop, 85mm, shallow depth of field, calm direct gaze. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -39,6 +40,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Muted grey wall #C9CCCB, natural skin, wardrobe per spec.
 - **Character / reference:** Attach public/flow/portrait-lilith.webp for lighting and grade ONLY (not the face). Identity comes from the written spec below.
 - **Placement:** Hall of Inhabitants bay, /genesis/aenoch, Ceremony cast list.
+- **Attach before generating:** None (text only). Once approved it becomes the identity reference for every later image of this person.
 - **Prompt:**
 
 > Studio portrait, shoulders up, of ÆNOCH, a fictional adult aged 45: Warm tan-brown with a red-gold undertone; Tall, lean, upright; Long face, high forehead; Deep, calm eyes; Strong nose, defined cheekbones; Smile lines and a still mouth; A shaved scalp with a faint tattoo of a line across the crown; hair: Shaved; a pale braid at the nape; eyes: Very dark brown. Wardrobe: glacial white translucent mesh collar. Plain grey studio backdrop, 85mm, shallow depth of field, calm direct gaze. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -51,6 +53,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue.
 - **Character / reference:** No person. Style reference: attach one finished room from this set once approved so the eight share a grade.
 - **Placement:** Background of /genesis/lilith; Hall bay hover; transition plate.
+- **Attach before generating:** public/brand/emblem-spire-alpha.webp, as the source of the arch and tapered-curve vocabulary only
 - **Prompt:**
 
 > Floor and walls of polished obsidian continuing without a visible edge, one tall pointed arch of pale light at the far end, its reflection doubling it in the floor so depth is ambiguous, no furniture, a human-scale threshold at one side. No people. Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. One narrow overhead cold light and a thin vertical slit of white light at the far right; deep shadows, restrained reflections. Palette: Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue. Materials: tinted mirror glass, polished basalt, blackened steel. 28mm, centred symmetrical, slow push-in if filmed. Architectural photography, deep focus. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -63,6 +66,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green.
 - **Character / reference:** No person. Style reference: attach one finished room from this set once approved so the eight share a grade.
 - **Placement:** Background of /genesis/evae; Hall bay hover; transition plate.
+- **Attach before generating:** The APPROVED public/world/room-lilith.webp, as the style and architecture reference
 - **Prompt:**
 
 > A tall chamber hung with translucent membrane sheets in pale ice blue and ivory, suspended planters and trailing plants at different heights on fine cables, cuttings in glass vessels, curved tapering ribs overhead meeting in a pointed arch, soft light passing through the membranes, a human-scale doorway at the side. No people. Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. Even overcast daylight through glass; soft, shadowless, a little cool, with faint reflected green from leaves. Palette: Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green. Materials: glass, galvanised steel frame, terracotta, paper, linen. 35mm, slightly raised, gentle diagonal, locked off. Architectural photography, deep focus. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -75,6 +79,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights.
 - **Character / reference:** No person. Style reference: attach one finished room from this set once approved so the eight share a grade.
 - **Placement:** Background of /genesis/adaem; Hall bay hover; transition plate.
+- **Attach before generating:** The APPROVED public/world/room-lilith.webp, as the style and architecture reference
 - **Prompt:**
 
 > A vast foundry hall: cast titanium columns taper upward into pointed arches, a board-marked concrete floor, one long raw-steel workbench running down the central axis, unfinished garment frames standing along the walls like ribs, a human-scale door at the left that shows how large the room is. No people. Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. Low early-morning light from one tall east window, raking across the table and board-marked concrete; cool, soft shadows, no sun disc, no haze. Palette: Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights. Materials: board-marked concrete, brushed titanium, raw steel, unfinished pale timber frames. 35mm, eye height, one-point perspective, locked off. Architectural photography, deep focus. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -87,6 +92,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue.
 - **Character / reference:** Attach public/flow/portrait-lilith.webp: keep the SAME face, hair and age exactly. Attach public/world/room-lilith.webp (once it exists) for the room.
 - **Placement:** /genesis/lilith hero; Hall bay (full-length crop); Ceremony chapter card.
+- **Attach before generating:** public/flow/portrait-lilith.webp (identity: same face, hair, age); The APPROVED public/world/room-lilith.webp (the room)
 - **Prompt:**
 
 > Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. The same person as the attached portrait (LILITH, 33, hair: Jet black, cut asymmetrically: shaved on one side, long on the other), standing in The Void: Floor and walls of polished obsidian continuing without a visible edge, one tall pointed arch of pale light at the far end, its reflection doubling it in the floor so depth is ambiguous, no furniture, a human-scale threshold at one side. Wearing a concept look in the spirit of "AEGIS MANTLE": A black bodysuit under a titanium cuirass, pauldron shells, steel gauntlets with blade fins, a chrome Æ chest emblem and a reflective mantle that hangs from the shoulders. One narrow overhead cold light and a thin vertical slit of white light at the far right; deep shadows, restrained reflections. Palette: Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue. Face to face. Camera at exact eye height, centred, symmetrical. She looks directly into the lens, unhurried, without smiling. Nothing else competes with her gaze. Vertical frame, editorial campaign still. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -99,6 +105,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green.
 - **Character / reference:** Attach public/flow/portrait-evae.webp: keep the SAME face, hair and age exactly. Attach public/world/room-evae.webp (once it exists) for the room.
 - **Placement:** /genesis/evae hero; Hall bay (full-length crop); Ceremony chapter card.
+- **Attach before generating:** public/flow/portrait-evae.webp (identity: same face, hair, age); The APPROVED public/world/room-evae.webp (the room)
 - **Prompt:**
 
 > Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. The same person as the attached portrait (EVÆ, 29, hair: Dark brown, shoulder-length, always partly tied up with a metal pin), standing in The Biosphere: A tall chamber hung with translucent membrane sheets in pale ice blue and ivory, suspended planters and trailing plants at different heights on fine cables, cuttings in glass vessels, curved tapering ribs overhead meeting in a pointed arch, soft light passing through the membranes, a human-scale doorway at the side. Wearing a concept look in the spirit of "MENISCUS DRESS": A fluid dress with thermoformed shoulder lobes and a hem that appears to pool and drip. Even overcast daylight through glass; soft, shadowless, a little cool, with faint reflected green from leaves. Palette: Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green. She is seen through a translucent membrane that hangs between camera and subject: soft diffusion that thins toward one side so her face resolves there; she is mid-turn, handling a living plant stem, unaware of the camera at first. Vertical frame, editorial campaign still. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -111,6 +118,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights.
 - **Character / reference:** Attach public/flow/portrait-adaem.webp: keep the SAME face, hair and age exactly. Attach public/world/room-adaem.webp (once it exists) for the room.
 - **Placement:** /genesis/adaem hero; Hall bay (full-length crop); Ceremony chapter card.
+- **Attach before generating:** public/flow/portrait-adaem.webp (identity: same face, hair, age); The APPROVED public/world/room-adaem.webp (the room)
 - **Prompt:**
 
 > Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. The same person as the attached portrait (ADÆM, 38, hair: Cropped close, dyed silver-white at the tips), standing in The Foundry: A vast foundry hall: cast titanium columns taper upward into pointed arches, a board-marked concrete floor, one long raw-steel workbench running down the central axis, unfinished garment frames standing along the walls like ribs, a human-scale door at the left that shows how large the room is. Wearing a concept look in the spirit of "PLINTH COAT": A box-section charcoal coat with wide trousers: a monument you can walk in. Low early-morning light from one tall east window, raking across the table and board-marked concrete; cool, soft shadows, no sun disc, no haze. Palette: Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights. Camera low, about knee height, tilted up: he is seen from below, standing at full height, his presence physical and monumental against the structure behind. Weight settled, hands relaxed, eyes level to the horizon, not to the lens. Vertical frame, editorial campaign still. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -123,6 +131,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.
 - **Character / reference:** Body type and styling from LILITH (portrait public/flow/portrait-lilith.webp, face NOT shown).
 - **Placement:** Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.
+- **Attach before generating:** public/renders/aegis-mantle.png as a silhouette guide only (it is a mannequin construction study, not a finished garment); public/flow/portrait-lilith.webp for body type and styling only; the face stays out of frame
 - **Prompt:**
 
 > Luxury fashion product photograph. a torso and legs, face out of frame (crop at the collarbone), wearing "AEGIS MANTLE": A black bodysuit under a titanium cuirass, pauldron shells, steel gauntlets with blade fins, a chrome Æ chest emblem and a reflective mantle that hangs from the shoulders. Silhouette: Chest emblem on a sculpted cuirass; domed shoulders; gauntlets to the elbow. Materials: Stretch bodysuit (candidate), Moulded shell cuirass, titanium-finish (research), Thermoformed pauldron shells, Steel-finish gauntlets, Reflective woven mantle. Seamless #E4E7EA studio backdrop, 100mm, single soft key from the left, precise sharp detail, true colour. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -135,6 +144,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.
 - **Character / reference:** Body type and styling from LILITH (portrait public/flow/portrait-lilith.webp, face NOT shown).
 - **Placement:** Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.
+- **Attach before generating:** The APPROVED public/garments/aegis-mantle/hero.webp (same garment, seams, material, colour); public/renders/aegis-mantle.png as a silhouette guide only
 - **Prompt:**
 
 > The same garment as the attached hero image seen from directly behind. The mantle falls in a narrow wedge to the knee. Same studio, same light, same framing. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -147,6 +157,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.
 - **Character / reference:** Body type and styling from LILITH (portrait public/flow/portrait-lilith.webp, face NOT shown).
 - **Placement:** Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.
+- **Attach before generating:** The APPROVED public/garments/aegis-mantle/hero.webp (same garment, seams, material, colour); public/renders/aegis-mantle.png as a silhouette guide only
 - **Prompt:**
 
 > Extreme close-up of a construction detail of "AEGIS MANTLE": Bodysuit with flatlock seams; Cuirass shell; Back zip on bodysuit. Materials: Stretch bodysuit (candidate), Moulded shell cuirass, titanium-finish (research), Thermoformed pauldron shells, Steel-finish gauntlets, Reflective woven mantle. Raking light, 100mm macro, shallow depth. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -159,6 +170,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.
 - **Character / reference:** Body type and styling from EVÆ (portrait public/flow/portrait-evae.webp, face NOT shown).
 - **Placement:** Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.
+- **Attach before generating:** public/renders/crane-coat.png as a silhouette guide only (it is a mannequin construction study, not a finished garment); public/flow/portrait-evae.webp for body type and styling only; the face stays out of frame
 - **Prompt:**
 
 > Luxury fashion product photograph. a torso and legs, face out of frame (crop at the collarbone), wearing "CRANE COAT": A long coat built from folded planes, with a laser-cut mesh yoke and panel trousers. Every crease is a seam. Silhouette: Long A-line coat; diamond tessellation on the bodice. Materials: Bonded technical laminate (paper-like hand), Laser-cut metallic-coated mesh, Heat-set polyester, Taupe crepe. Seamless #F5F6F7 studio backdrop, 100mm, single soft key from the left, precise sharp detail, true colour. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -171,6 +183,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.
 - **Character / reference:** Body type and styling from EVÆ (portrait public/flow/portrait-evae.webp, face NOT shown).
 - **Placement:** Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.
+- **Attach before generating:** The APPROVED public/garments/crane-coat/hero.webp (same garment, seams, material, colour); public/renders/crane-coat.png as a silhouette guide only
 - **Prompt:**
 
 > The same garment as the attached hero image seen from directly behind. Unbroken fold field from the yoke to the hem. Same studio, same light, same framing. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -183,6 +196,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.
 - **Character / reference:** Body type and styling from EVÆ (portrait public/flow/portrait-evae.webp, face NOT shown).
 - **Placement:** Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.
+- **Attach before generating:** The APPROVED public/garments/crane-coat/hero.webp (same garment, seams, material, colour); public/renders/crane-coat.png as a silhouette guide only
 - **Prompt:**
 
 > Extreme close-up of a construction detail of "CRANE COAT": Welded or taped crease seams; Laminate with a fold memory; Magnetic front placket. Materials: Bonded technical laminate (paper-like hand), Laser-cut metallic-coated mesh, Heat-set polyester, Taupe crepe. Raking light, 100mm macro, shallow depth. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -195,6 +209,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.
 - **Character / reference:** Body type and styling from ADÆM (portrait public/flow/portrait-adaem.webp, face NOT shown).
 - **Placement:** Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.
+- **Attach before generating:** public/renders/plinth-coat.png as a silhouette guide only (it is a mannequin construction study, not a finished garment); public/flow/portrait-adaem.webp for body type and styling only; the face stays out of frame
 - **Prompt:**
 
 > Luxury fashion product photograph. a torso and legs, face out of frame (crop at the collarbone), wearing "PLINTH COAT": A box-section charcoal coat with wide trousers: a monument you can walk in. Silhouette: Rectangular coat to the knee. Materials: Wool-blend or technical twill, heavy, Recycled lining, Wide-leg trouser fabric. Seamless #DDD3C2 studio backdrop, 100mm, single soft key from the left, precise sharp detail, true colour. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -207,6 +222,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.
 - **Character / reference:** Body type and styling from ADÆM (portrait public/flow/portrait-adaem.webp, face NOT shown).
 - **Placement:** Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.
+- **Attach before generating:** The APPROVED public/garments/plinth-coat/hero.webp (same garment, seams, material, colour); public/renders/plinth-coat.png as a silhouette guide only
 - **Prompt:**
 
 > The same garment as the attached hero image seen from directly behind. Straight, unvented. Same studio, same light, same framing. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -219,6 +235,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** #DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.
 - **Character / reference:** Body type and styling from ADÆM (portrait public/flow/portrait-adaem.webp, face NOT shown).
 - **Placement:** Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.
+- **Attach before generating:** The APPROVED public/garments/plinth-coat/hero.webp (same garment, seams, material, colour); public/renders/plinth-coat.png as a silhouette guide only
 - **Prompt:**
 
 > Extreme close-up of a construction detail of "PLINTH COAT": Flat-felled seams; Interlining throughout; Concealed button front. Materials: Wool-blend or technical twill, heavy, Recycled lining, Wide-leg trouser fabric. Raking light, 100mm macro, shallow depth. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -231,6 +248,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.
 - **Character / reference:** Use public/world/room-lilith.webp (once it exists) as the architectural reference for keyframes 2 and 3.
 - **Placement:** / (Arrival). Also the start/end frames for the Google Flow arrival film.
+- **Attach before generating:** None (text only)
 - **Prompt:**
 
 > The familiar world dissolving: a plain porcelain-white contemporary room, shot from the visitor's eye height, the edges of the room already smearing and refracting as if seen through thick glass, depth collapsing toward a single vanishing point; a grey wool coat on a hook is the last recognisable object. Flat overcast daylight turning cold and directional toward the vanishing point.  Photorealistic cinematic still, 28mm, no text, no HUD, no neon, no lens flare. Original fictional subject; resembles no real person.
@@ -243,6 +261,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.
 - **Character / reference:** Use public/world/room-lilith.webp (once it exists) as the architectural reference for keyframes 2 and 3.
 - **Placement:** / (Arrival). Also the start/end frames for the Google Flow arrival film.
+- **Attach before generating:** The APPROVED public/world/room-lilith.webp
 - **Prompt:**
 
 > First-person view walking down a long obsidian hall toward one tall pointed arch of pale light, its reflection doubling it in the polished floor; a single human-scale figure in a tapered coat stands under the arch, scale clear. One narrow overhead cold light, the arch glowing as a structural material. Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. Photorealistic cinematic still, 28mm, no text, no HUD, no neon, no lens flare. Original fictional subject; resembles no real person.
@@ -255,6 +274,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.
 - **Character / reference:** Attach public/flow/portrait-lilith.webp: same face, hair and age exactly.
 - **Placement:** / (Arrival). Also the start/end frames for the Google Flow arrival film.
+- **Attach before generating:** public/flow/portrait-lilith.webp (identity); The APPROVED public/world/full-lilith.webp; The APPROVED public/world/arrival-2-threshold.webp (continuity of the architecture)
 - **Prompt:**
 
 > The arch has opened into a pale studio wall; Lilith stands close and centred, eye height, and has just noticed the visitor, her eyes meeting the lens, a faint change in her expression, nothing else in the frame. Soft pale daylight, slight rim of cold light on the collar.  Photorealistic cinematic still, 28mm, no text, no HUD, no neon, no lens flare. Original fictional subject; resembles no real person.
@@ -267,6 +287,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** True material colour on a neutral fossil-ivory surface.
 - **Character / reference:** No person.
 - **Placement:** Laboratory material stage; Gallery detail; /materials.
+- **Attach before generating:** None (text only)
 - **Prompt:**
 
 > Macro photograph of Titanium: Machined or formed titanium for light, strong hardware. Light for its strength; Muted grey; Costly to work. Raking light, 100mm macro, neutral surface. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -279,6 +300,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** True material colour on a neutral fossil-ivory surface.
 - **Character / reference:** No person.
 - **Placement:** Laboratory material stage; Gallery detail; /materials.
+- **Attach before generating:** None (text only)
 - **Prompt:**
 
 > Macro photograph of Layered organza: Sheer, crisp plain-weave fabric used for volume and under-structure. Translucent and crisp; Frays; Layers build colour. Raking light, 100mm macro, neutral surface. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -291,6 +313,7 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 - **Palette:** True material colour on a neutral fossil-ivory surface.
 - **Character / reference:** No person.
 - **Placement:** Laboratory material stage; Gallery detail; /materials.
+- **Attach before generating:** None (text only)
 - **Prompt:**
 
 > Macro photograph of Heavy twill or wool blend (charcoal, beige): Dense woven tailoring cloth for monumental coats. Holds structure; Warm; Heavy in volume. Raking light, 100mm macro, neutral surface. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
@@ -488,14 +511,14 @@ No paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later a
 ### `public/world/full-aebel.webp`
 - **Tool:** ImageGen
 - **Aspect / size:** 3:4, 2400x3200
-- **Composition:** Editorial frame with the room The Sanctuary visible behind and around the subject, who is small enough to feel inside the architecture. An ordinary quiet moment, not a portrait: she is seated beside a tall window, reading a small bound book held in both hands, her gaze lowered to the page; through the window, out of focus, the unfamiliar towers of the civilisation. Warm natural window light on one side of her face. The camera is across the room and does not interrupt her. Movement character: Light, a little off-balance. Often stops to touch fabric.
+- **Composition:** Editorial frame with the room The Sanctuary visible behind and around the subject, who is small enough to feel inside the architecture. An ordinary quiet moment, not a portrait: he is seated beside a tall window, reading a small bound book held in both hands, his gaze lowered to the page; through the window, out of focus, the unfamiliar towers of the civilisation. Warm natural window light on one side of his face. The camera is across the room and does not interrupt him. Movement character: Light, a little off-balance. Often stops to touch fabric.
 - **Lighting:** Soft skylight falling in one pale rectangle on the floor; the rest of the room dim and warm.
 - **Palette:** Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows.
 - **Character / reference:** Attach public/flow/portrait-aebel.webp: keep the SAME face, hair and age exactly. Attach public/world/room-aebel.webp (once it exists) for the room.
 - **Placement:** /genesis/aebel hero; Hall bay (full-length crop); Ceremony chapter card.
 - **Prompt:**
 
-> Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. The same person as the attached portrait (ÆBEL, 24, hair: Dark brown, loose curls to the collar), standing in The Sanctuary: A small warm limestone chamber with a single tall pointed-arch window pouring soft natural light, rough plaster walls, a stone bench with folded fabrics, wool throws and cushions, swatches draped over a low table, a human-scale wooden door ajar. Wearing a concept look in the spirit of "PLEAT STUDY SET": A pre-stitched drape set that studies the sari’s pleat logic: pleated skirt, drape panel and metallic cropped blouse. A starting point to develop with artisans. Soft skylight falling in one pale rectangle on the floor; the rest of the room dim and warm. Palette: Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows. An ordinary quiet moment, not a portrait: she is seated beside a tall window, reading a small bound book held in both hands, her gaze lowered to the page; through the window, out of focus, the unfamiliar towers of the civilisation. Warm natural window light on one side of her face. The camera is across the room and does not interrupt her. Vertical frame, editorial campaign still. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
+> Shared architecture of the whole civilisation: One shared architecture: continuous seamless surfaces, tall pointed arches and tapered curves echoing the house emblem, strict bilateral symmetry, deep sculptural negative space, light used as a structural material, one clearly visible junction where two materials meet, and a human-scale doorway that makes the monumental volume legible. The same person as the attached portrait (ÆBEL, 24, hair: Dark brown, loose curls to the collar), standing in The Sanctuary: A small warm limestone chamber with a single tall pointed-arch window pouring soft natural light, rough plaster walls, a stone bench with folded fabrics, wool throws and cushions, swatches draped over a low table, a human-scale wooden door ajar. Wearing a concept look in the spirit of "PLEAT STUDY SET": A pre-stitched drape set that studies the sari’s pleat logic: pleated skirt, drape panel and metallic cropped blouse. A starting point to develop with artisans. Soft skylight falling in one pale rectangle on the floor; the rest of the room dim and warm. Palette: Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows. An ordinary quiet moment, not a portrait: he is seated beside a tall window, reading a small bound book held in both hands, his gaze lowered to the page; through the window, out of focus, the unfamiliar towers of the civilisation. Warm natural window light on one side of his face. The camera is across the room and does not interrupt him. Vertical frame, editorial campaign still. Photorealistic, restrained editorial photography. No text, no logos, no watermark, no neon, no cyberpunk, no HUD, no lens flare, no costume-party props. Natural materials and skin texture. Original fictional subject; resembles no real person or existing garment.
 
 ### `public/world/full-sophiae.webp`
 - **Tool:** ImageGen

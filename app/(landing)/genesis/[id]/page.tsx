@@ -47,7 +47,7 @@ export default async function Room({ params }: { params: Promise<{ id: string }>
         {id === 'sophiae' && <>{Name}<p className="rm-busy">She is busy with something else.</p></>}
         {id === 'aenoch' && <>{Name}</>}
         {!person && !['sophiae', 'aenoch'].includes(id) && null}
-        <p className="rm-cap">{e.room}{!room && ' · architectural drawing, not a photograph'}{!person && ' · not yet photographed'}{id === 'aebel' && !full && ' · this portrait stands in for a photograph of an ordinary moment'}</p>
+        <p className="rm-cap">{e.room}{!room && ' · architectural drawing, not a photograph'}{!person && ' · not yet photographed'}{id === 'aebel' && !full && process.env.NODE_ENV !== 'production' && ' · [dev note] this portrait stands in for the planned photograph of an ordinary moment'}</p>
       </section>
 
       <section className="rm-body">

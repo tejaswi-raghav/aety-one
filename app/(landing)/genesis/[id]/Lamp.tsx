@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 /**
  * LUCÆL is first met through glare, and the eyes adjust: the picture sharpens as the light drops.
  * The control is a native range input (keyboard, touch, screen reader). Nothing waits on a timer.
- * Under reduced motion or more-contrast the light starts low, so nobody has to operate anything to see her.
+ * Under reduced motion or more-contrast the light starts low, so nobody has to operate anything to see him.
  */
 export function Lamp({ children }: { children: React.ReactNode }) {
   const [lux, setLux] = useState(100); const prev = useRef(100); const [dir, setDir] = useState<'down' | 'up'>('down');
