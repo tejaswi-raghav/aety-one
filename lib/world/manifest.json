@@ -1,0 +1,1289 @@
+[
+ {
+  "file": "public/flow/portrait-sophiae.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "1600x900",
+  "group": "People",
+  "palette": "Muted grey wall #C9CCCB, natural skin, wardrobe per spec.",
+  "place": "Hall of Inhabitants bay, /genesis/sophiae, Ceremony cast list."
+ },
+ {
+  "file": "public/flow/portrait-aenoch.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "1600x900",
+  "group": "People",
+  "palette": "Muted grey wall #C9CCCB, natural skin, wardrobe per spec.",
+  "place": "Hall of Inhabitants bay, /genesis/aenoch, Ceremony cast list."
+ },
+ {
+  "file": "public/world/room-adaem.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights.",
+  "place": "Background of /genesis/adaem; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-adaem.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights.",
+  "place": "/genesis/adaem hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-evae.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green.",
+  "place": "Background of /genesis/evae; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-evae.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green.",
+  "place": "/genesis/evae hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-lilith.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue.",
+  "place": "Background of /genesis/lilith; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-lilith.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue.",
+  "place": "/genesis/lilith hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-lucael.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Glacial white #F5F6F7, ice blue #A6DDF2, polished steel #666D75.",
+  "place": "Background of /genesis/lucael; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-lucael.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Glacial white #F5F6F7, ice blue #A6DDF2, polished steel #666D75.",
+  "place": "/genesis/lucael hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-kaein.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Petroleum green #343D35, taupe #A99E8B, polished steel #666D75, charcoal #292B2D.",
+  "place": "Background of /genesis/kaein; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-kaein.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Petroleum green #343D35, taupe #A99E8B, polished steel #666D75, charcoal #292B2D.",
+  "place": "/genesis/kaein hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-aebel.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows.",
+  "place": "Background of /genesis/aebel; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-aebel.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows.",
+  "place": "/genesis/aebel hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-sophiae.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Fossil ivory #E8E4DB, taupe #A99E8B, petroleum green #343D35 accents, surgical silver #A8A9A4.",
+  "place": "Background of /genesis/sophiae; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-sophiae.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Fossil ivory #E8E4DB, taupe #A99E8B, petroleum green #343D35 accents, surgical silver #A8A9A4.",
+  "place": "/genesis/sophiae hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "file": "public/world/room-aenoch.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Rooms",
+  "palette": "Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.",
+  "place": "Background of /genesis/aenoch; Hall bay hover; transition plate."
+ },
+ {
+  "file": "public/world/full-aenoch.webp",
+  "kind": "image",
+  "aspect": "3:4",
+  "size": "2400x3200",
+  "group": "People in their rooms",
+  "palette": "Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.",
+  "place": "/genesis/aenoch hero; Hall bay (full-length crop); Ceremony chapter card."
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #292B2D, #A6DDF2.",
+  "place": "Collections chapter 01, Gallery /gallery/rib-line-set, Archives wall, /look/rib-line-set.",
+  "file": "public/garments/rib-line-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #292B2D, #A6DDF2.",
+  "place": "Collections chapter 01, Gallery /gallery/rib-line-set, Archives wall, /look/rib-line-set.",
+  "file": "public/garments/rib-line-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #292B2D, #A6DDF2.",
+  "place": "Collections chapter 01, Gallery /gallery/rib-line-set, Archives wall, /look/rib-line-set.",
+  "file": "public/garments/rib-line-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 01, Gallery /gallery/costal-architecture, Archives wall, /look/costal-architecture.",
+  "file": "public/garments/costal-architecture/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 01, Gallery /gallery/costal-architecture, Archives wall, /look/costal-architecture.",
+  "file": "public/garments/costal-architecture/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 01, Gallery /gallery/costal-architecture, Archives wall, /look/costal-architecture.",
+  "file": "public/garments/costal-architecture/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #C5C9CE, #9299A1.",
+  "place": "Collections chapter 01, Gallery /gallery/ossuary-gown, Archives wall, /look/ossuary-gown.",
+  "file": "public/garments/ossuary-gown/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #C5C9CE, #9299A1.",
+  "place": "Collections chapter 01, Gallery /gallery/ossuary-gown, Archives wall, /look/ossuary-gown.",
+  "file": "public/garments/ossuary-gown/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E9EBED ground, #292B2D shadow, #9299A1 accent; garment in #C5C9CE, #9299A1.",
+  "place": "Collections chapter 01, Gallery /gallery/ossuary-gown, Archives wall, /look/ossuary-gown.",
+  "file": "public/garments/ossuary-gown/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #A99E8B.",
+  "place": "Collections chapter 02, Gallery /gallery/tessera-set, Archives wall, /look/tessera-set.",
+  "file": "public/garments/tessera-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #A99E8B.",
+  "place": "Collections chapter 02, Gallery /gallery/tessera-set, Archives wall, /look/tessera-set.",
+  "file": "public/garments/tessera-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #A99E8B.",
+  "place": "Collections chapter 02, Gallery /gallery/tessera-set, Archives wall, /look/tessera-set.",
+  "file": "public/garments/tessera-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.",
+  "file": "public/garments/crane-coat/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.",
+  "file": "public/garments/crane-coat/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/crane-coat, Archives wall, /look/crane-coat.",
+  "file": "public/garments/crane-coat/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/net-gown, Archives wall, /look/net-gown.",
+  "file": "public/garments/net-gown/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/net-gown, Archives wall, /look/net-gown.",
+  "file": "public/garments/net-gown/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #292B2D shadow, #DDD3C2 accent; garment in #F5F6F7, #DDD3C2.",
+  "place": "Collections chapter 02, Gallery /gallery/net-gown, Archives wall, /look/net-gown.",
+  "file": "public/garments/net-gown/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #F5F6F7.",
+  "place": "Collections chapter 03, Gallery /gallery/quicksilver-set, Archives wall, /look/quicksilver-set.",
+  "file": "public/garments/quicksilver-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #F5F6F7.",
+  "place": "Collections chapter 03, Gallery /gallery/quicksilver-set, Archives wall, /look/quicksilver-set.",
+  "file": "public/garments/quicksilver-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #F5F6F7.",
+  "place": "Collections chapter 03, Gallery /gallery/quicksilver-set, Archives wall, /look/quicksilver-set.",
+  "file": "public/garments/quicksilver-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/meniscus-dress, Archives wall, /look/meniscus-dress.",
+  "file": "public/garments/meniscus-dress/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/meniscus-dress, Archives wall, /look/meniscus-dress.",
+  "file": "public/garments/meniscus-dress/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/meniscus-dress, Archives wall, /look/meniscus-dress.",
+  "file": "public/garments/meniscus-dress/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/liquid-sovereign, Archives wall, /look/liquid-sovereign.",
+  "file": "public/garments/liquid-sovereign/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/liquid-sovereign, Archives wall, /look/liquid-sovereign.",
+  "file": "public/garments/liquid-sovereign/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDE1E5 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #C5C9CE.",
+  "place": "Collections chapter 03, Gallery /gallery/liquid-sovereign, Archives wall, /look/liquid-sovereign.",
+  "file": "public/garments/liquid-sovereign/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #F5F6F7, #C5C9CE.",
+  "place": "Collections chapter 04, Gallery /gallery/glacier-set, Archives wall, /look/glacier-set.",
+  "file": "public/garments/glacier-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #F5F6F7, #C5C9CE.",
+  "place": "Collections chapter 04, Gallery /gallery/glacier-set, Archives wall, /look/glacier-set.",
+  "file": "public/garments/glacier-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #F5F6F7, #C5C9CE.",
+  "place": "Collections chapter 04, Gallery /gallery/glacier-set, Archives wall, /look/glacier-set.",
+  "file": "public/garments/glacier-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/crevasse-coat, Archives wall, /look/crevasse-coat.",
+  "file": "public/garments/crevasse-coat/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/crevasse-coat, Archives wall, /look/crevasse-coat.",
+  "file": "public/garments/crevasse-coat/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/crevasse-coat, Archives wall, /look/crevasse-coat.",
+  "file": "public/garments/crevasse-coat/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/frozen-light-gown, Archives wall, /look/frozen-light-gown.",
+  "file": "public/garments/frozen-light-gown/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/frozen-light-gown, Archives wall, /look/frozen-light-gown.",
+  "file": "public/garments/frozen-light-gown/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#EDF5F9 ground, #292B2D shadow, #A6DDF2 accent; garment in #A6DDF2, #F5F6F7.",
+  "place": "Collections chapter 04, Gallery /gallery/frozen-light-gown, Archives wall, /look/frozen-light-gown.",
+  "file": "public/garments/frozen-light-gown/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.",
+  "place": "Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.",
+  "file": "public/garments/plinth-coat/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.",
+  "place": "Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.",
+  "file": "public/garments/plinth-coat/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #666D75.",
+  "place": "Collections chapter 05, Gallery /gallery/plinth-coat, Archives wall, /look/plinth-coat.",
+  "file": "public/garments/plinth-coat/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/cantilever-suit, Archives wall, /look/cantilever-suit.",
+  "file": "public/garments/cantilever-suit/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/cantilever-suit, Archives wall, /look/cantilever-suit.",
+  "file": "public/garments/cantilever-suit/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #292B2D, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/cantilever-suit, Archives wall, /look/cantilever-suit.",
+  "file": "public/garments/cantilever-suit/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #B9B4AA, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/colossus-cape-coat, Archives wall, /look/colossus-cape-coat.",
+  "file": "public/garments/colossus-cape-coat/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #B9B4AA, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/colossus-cape-coat, Archives wall, /look/colossus-cape-coat.",
+  "file": "public/garments/colossus-cape-coat/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#DDD3C2 ground, #080808 shadow, #666D75 accent; garment in #B9B4AA, #9299A1.",
+  "place": "Collections chapter 05, Gallery /gallery/colossus-cape-coat, Archives wall, /look/colossus-cape-coat.",
+  "file": "public/garments/colossus-cape-coat/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #A99E8B.",
+  "place": "Collections chapter 06, Gallery /gallery/pleat-study-set, Archives wall, /look/pleat-study-set.",
+  "file": "public/garments/pleat-study-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #A99E8B.",
+  "place": "Collections chapter 06, Gallery /gallery/pleat-study-set, Archives wall, /look/pleat-study-set.",
+  "file": "public/garments/pleat-study-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #A99E8B.",
+  "place": "Collections chapter 06, Gallery /gallery/pleat-study-set, Archives wall, /look/pleat-study-set.",
+  "file": "public/garments/pleat-study-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/parametric-pallu, Archives wall, /look/parametric-pallu.",
+  "file": "public/garments/parametric-pallu/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/parametric-pallu, Archives wall, /look/parametric-pallu.",
+  "file": "public/garments/parametric-pallu/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #D9CEB8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/parametric-pallu, Archives wall, /look/parametric-pallu.",
+  "file": "public/garments/parametric-pallu/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #E5DCC8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/vastra-lattice, Archives wall, /look/vastra-lattice.",
+  "file": "public/garments/vastra-lattice/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #E5DCC8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/vastra-lattice, Archives wall, /look/vastra-lattice.",
+  "file": "public/garments/vastra-lattice/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F1EBE0 ground, #292B2D shadow, #A99E8B accent; garment in #E5DCC8, #C5C9CE.",
+  "place": "Collections chapter 06, Gallery /gallery/vastra-lattice, Archives wall, /look/vastra-lattice.",
+  "file": "public/garments/vastra-lattice/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #080808, #9299A1.",
+  "place": "Collections chapter 07, Gallery /gallery/diagrid-set, Archives wall, /look/diagrid-set.",
+  "file": "public/garments/diagrid-set/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #080808, #9299A1.",
+  "place": "Collections chapter 07, Gallery /gallery/diagrid-set, Archives wall, /look/diagrid-set.",
+  "file": "public/garments/diagrid-set/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #080808, #9299A1.",
+  "place": "Collections chapter 07, Gallery /gallery/diagrid-set, Archives wall, /look/diagrid-set.",
+  "file": "public/garments/diagrid-set/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #A6DDF2.",
+  "place": "Collections chapter 07, Gallery /gallery/cell-division-dress, Archives wall, /look/cell-division-dress.",
+  "file": "public/garments/cell-division-dress/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #A6DDF2.",
+  "place": "Collections chapter 07, Gallery /gallery/cell-division-dress, Archives wall, /look/cell-division-dress.",
+  "file": "public/garments/cell-division-dress/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #A6DDF2.",
+  "place": "Collections chapter 07, Gallery /gallery/cell-division-dress, Archives wall, /look/cell-division-dress.",
+  "file": "public/garments/cell-division-dress/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #F5F6F7.",
+  "place": "Collections chapter 07, Gallery /gallery/cathedral-mesh, Archives wall, /look/cathedral-mesh.",
+  "file": "public/garments/cathedral-mesh/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #F5F6F7.",
+  "place": "Collections chapter 07, Gallery /gallery/cathedral-mesh, Archives wall, /look/cathedral-mesh.",
+  "file": "public/garments/cathedral-mesh/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#F5F6F7 ground, #080808 shadow, #A6DDF2 accent; garment in #8A9198, #F5F6F7.",
+  "place": "Collections chapter 07, Gallery /gallery/cathedral-mesh, Archives wall, /look/cathedral-mesh.",
+  "file": "public/garments/cathedral-mesh/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-01-optics, Archives wall, /look/find-01-optics.",
+  "file": "public/garments/find-01-optics/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-01-optics, Archives wall, /look/find-01-optics.",
+  "file": "public/garments/find-01-optics/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-01-optics, Archives wall, /look/find-01-optics.",
+  "file": "public/garments/find-01-optics/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #DDD3C2.",
+  "place": "Collections chapter 08, Gallery /gallery/find-02-modular-carry, Archives wall, /look/find-02-modular-carry.",
+  "file": "public/garments/find-02-modular-carry/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #DDD3C2.",
+  "place": "Collections chapter 08, Gallery /gallery/find-02-modular-carry, Archives wall, /look/find-02-modular-carry.",
+  "file": "public/garments/find-02-modular-carry/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #DDD3C2.",
+  "place": "Collections chapter 08, Gallery /gallery/find-02-modular-carry, Archives wall, /look/find-02-modular-carry.",
+  "file": "public/garments/find-02-modular-carry/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-03-crown, Archives wall, /look/find-03-crown.",
+  "file": "public/garments/find-03-crown/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-03-crown, Archives wall, /look/find-03-crown.",
+  "file": "public/garments/find-03-crown/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E3E6E9 ground, #080808 shadow, #C5C9CE accent; garment in #F4F6F8, #292B2D.",
+  "place": "Collections chapter 08, Gallery /gallery/find-03-crown, Archives wall, /look/find-03-crown.",
+  "file": "public/garments/find-03-crown/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/sentinel-suit, Archives wall, /look/sentinel-suit.",
+  "file": "public/garments/sentinel-suit/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/sentinel-suit, Archives wall, /look/sentinel-suit.",
+  "file": "public/garments/sentinel-suit/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/sentinel-suit, Archives wall, /look/sentinel-suit.",
+  "file": "public/garments/sentinel-suit/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.",
+  "file": "public/garments/aegis-mantle/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.",
+  "file": "public/garments/aegis-mantle/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #9299A1, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/aegis-mantle, Archives wall, /look/aegis-mantle.",
+  "file": "public/garments/aegis-mantle/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/zenith-ascendant, Archives wall, /look/zenith-ascendant.",
+  "file": "public/garments/zenith-ascendant/hero.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/zenith-ascendant, Archives wall, /look/zenith-ascendant.",
+  "file": "public/garments/zenith-ascendant/back.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "kind": "image",
+  "group": "Garments",
+  "palette": "#E4E7EA ground, #080808 shadow, #C5C9CE accent; garment in #C5C9CE, #080808.",
+  "place": "Collections chapter 09, Gallery /gallery/zenith-ascendant, Archives wall, /look/zenith-ascendant.",
+  "file": "public/garments/zenith-ascendant/detail.webp",
+  "aspect": "4:5",
+  "size": "2000x2500"
+ },
+ {
+  "file": "public/materials/metal-coated.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/reflective.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/metal-mesh.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/pleated-technical.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/organza.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/tpu.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/crystalline-film.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/laser-cut.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/brushed-aluminium.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/steel-jewellery.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/titanium.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/concrete-finish.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/heavy-wool.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/materials/satin.webp",
+  "kind": "image",
+  "aspect": "1:1",
+  "size": "1600x1600",
+  "group": "Materials",
+  "palette": "True material colour on a neutral fossil-ivory surface.",
+  "place": "Laboratory material stage; Gallery detail; /materials."
+ },
+ {
+  "file": "public/lab/01-sketch.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 01."
+ },
+ {
+  "file": "public/lab/02-pattern.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 02."
+ },
+ {
+  "file": "public/lab/03-toile.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 03."
+ },
+ {
+  "file": "public/lab/04-material.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 04."
+ },
+ {
+  "file": "public/lab/05-construction.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 05."
+ },
+ {
+  "file": "public/lab/06-fitting.webp",
+  "kind": "image",
+  "aspect": "3:2",
+  "size": "2400x1600",
+  "group": "Laboratory",
+  "palette": "Petroleum green #343D35 environment, fossil ivory paper, titanium tools.",
+  "place": "/laboratory stage 06."
+ },
+ {
+  "file": "public/archive/2026.webp",
+  "kind": "image",
+  "aspect": "4:5",
+  "size": "2000x2500",
+  "group": "Archives",
+  "palette": "Fossil ivory #E8E4DB wall; garments per year.",
+  "place": "/archives timeline wall."
+ },
+ {
+  "file": "public/archive/2045.webp",
+  "kind": "image",
+  "aspect": "4:5",
+  "size": "2000x2500",
+  "group": "Archives",
+  "palette": "Fossil ivory #E8E4DB wall; garments per year.",
+  "place": "/archives timeline wall."
+ },
+ {
+  "file": "public/archive/2065.webp",
+  "kind": "image",
+  "aspect": "4:5",
+  "size": "2000x2500",
+  "group": "Archives",
+  "palette": "Fossil ivory #E8E4DB wall; garments per year.",
+  "place": "/archives timeline wall."
+ },
+ {
+  "file": "public/archive/2085.webp",
+  "kind": "image",
+  "aspect": "4:5",
+  "size": "2000x2500",
+  "group": "Archives",
+  "palette": "Fossil ivory #E8E4DB wall; garments per year.",
+  "place": "/archives timeline wall."
+ },
+ {
+  "file": "public/archive/2100.webp",
+  "kind": "image",
+  "aspect": "4:5",
+  "size": "2000x2500",
+  "group": "Archives",
+  "palette": "Fossil ivory #E8E4DB wall; garments per year.",
+  "place": "/archives timeline wall."
+ },
+ {
+  "file": "public/flow/arrival-corridor.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Porcelain #ECEAE4 to obsidian #0E100F, one trace of mercury.",
+  "place": "/ (Arrival)"
+ },
+ {
+  "file": "public/flow/ceremony-wide.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Obsidian, charcoal, fossil ivory.",
+  "place": "/runway (Ceremony)"
+ },
+ {
+  "file": "public/flow/ceremony-close.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Black, mercury edge light.",
+  "place": "/runway (Ceremony)"
+ },
+ {
+  "file": "public/flow/ceremony-finale.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Obsidian floor, ivory wall, each figure in their own palette.",
+  "place": "/runway (Ceremony)"
+ },
+ {
+  "file": "public/flow/lab-hands.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Petroleum green, ivory, steel.",
+  "place": "/laboratory"
+ },
+ {
+  "file": "public/flow/lab-seam.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Black cloth, white thread, steel.",
+  "place": "/laboratory"
+ },
+ {
+  "file": "public/flow/lab-fitting.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Petroleum green wall, ivory muslin.",
+  "place": "/laboratory"
+ },
+ {
+  "file": "public/flow/archive-walk.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Fossil ivory, titanium plinths.",
+  "place": "/archives"
+ },
+ {
+  "file": "public/flow/clip-aebel.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows.",
+  "place": "/genesis/aebel, Ceremony chapter."
+ },
+ {
+  "file": "public/flow/clip-sophiae.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Fossil ivory #E8E4DB, taupe #A99E8B, petroleum green #343D35 accents, surgical silver #A8A9A4.",
+  "place": "/genesis/sophiae, Ceremony chapter."
+ },
+ {
+  "file": "public/flow/clip-aenoch.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.",
+  "place": "/genesis/aenoch, Ceremony chapter."
+ },
+ {
+  "file": "public/world/room-adaem.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Charcoal #292B2D, titanium #9299A1, glacial white #F5F6F7 highlights.",
+  "place": "/genesis/adaem ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-evae.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Ice blue #A6DDF2, liquid mercury #C5C9CE, architectural beige #DDD3C2, muted leaf green.",
+  "place": "/genesis/evae ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-lilith.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Absolute black #080808, obsidian #0E100F, liquid mercury #C5C9CE, a trace of ice blue.",
+  "place": "/genesis/lilith ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-lucael.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Glacial white #F5F6F7, ice blue #A6DDF2, polished steel #666D75.",
+  "place": "/genesis/lucael ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-kaein.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Petroleum green #343D35, taupe #A99E8B, polished steel #666D75, charcoal #292B2D.",
+  "place": "/genesis/kaein ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-aebel.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Oxblood #702E38, fossil ivory #E8E4DB, taupe #A99E8B, deep brown shadows.",
+  "place": "/genesis/aebel ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-sophiae.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Fossil ivory #E8E4DB, taupe #A99E8B, petroleum green #343D35 accents, surgical silver #A8A9A4.",
+  "place": "/genesis/sophiae ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/room-aenoch.mp4",
+  "kind": "film",
+  "aspect": "16:9",
+  "size": "1920x1080, 8s, 24fps",
+  "group": "Cinematic",
+  "palette": "Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.",
+  "place": "/genesis/aenoch ambient loop; threshold transition into the room."
+ }
+]
