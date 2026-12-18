@@ -2,48 +2,55 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-type Stage = 'now' | 'travel' | 'then';
+/**
+ * Three experiences, not a counter: the familiar page breaks apart (disorientation), an unfamiliar room takes its place (arrival),
+ * and the room's light opens onto a person who looks back (recognition). Built from stills, optics and architecture.
+ * It is not a film and does not pretend to be one. The visitor can skip at any moment; nothing waits on a loader.
+ */
+type Stage = 'now' | 'break' | 'hall' | 'meet';
+const BANDS = 7;
 
-export function Arrival() {
+export function Arrival({ room, hall }: { room?: string; hall: React.ReactNode }) {
   const [stage, setStage] = useState<Stage>('now');
-  const [year, setYear] = useState(2026);
-  const reduce = useRef(false);
-  const raf = useRef(0);
-  useEffect(() => { reduce.current = window.matchMedia('(prefers-reduced-motion: reduce)').matches; return () => cancelAnimationFrame(raf.current); }, []);
-
-  function arrive() { cancelAnimationFrame(raf.current); setYear(2100); setStage('then'); }
+  const timers = useRef<number[]>([]);
+  const clear = () => { timers.current.forEach(clearTimeout); timers.current = []; };
+  useEffect(() => () => clear(), []);
+  function meet() { clear(); setStage('meet'); }
   function go() {
     if (stage !== 'now') return;
-    if (reduce.current) return arrive();
-    setStage('travel');
-    const t0 = performance.now(); const D = 3400;
-    const tick = (t: number) => {
-      const p = Math.min(1, (t - t0) / D);
-      const e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-      setYear(Math.round(2026 + 74 * e));
-      if (p < 1) raf.current = requestAnimationFrame(tick); else setStage('then');
-    };
-    raf.current = requestAnimationFrame(tick);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return meet();
+    setStage('break');
+    timers.current.push(window.setTimeout(() => setStage('hall'), 1250), window.setTimeout(() => setStage('meet'), 4700));
   }
-
+  const page = (
+    <div className="arr-page">
+      <p className="arr-lede">You are here.</p>
+      <p className="arr-big">Before this, clothing was something you bought.</p>
+    </div>
+  );
   return (
-    <main id="main" className={`arr arr-${stage}`}>
-      <div className="arr-scene">
-        <img className="arr-img" src="/flow/lp-hero-lilith.webp" alt="Lilith, close-cropped dark hair, in a black sculpted shell collar against a pale studio wall. AI-generated image of a fictional person." width={2200} height={1238} fetchPriority="high" />
-        <div className="arr-caption">
-          <p className="arr-name">Lilith</p>
-          <p className="arr-links"><a href="/genesis">Meet the inhabitants</a><a href="/philosophy">What the house believes</a></p>
-        </div>
+    <main id="main" className={`arr st-${stage}`}>
+      <div className="arr-photo">
+        <img src="/flow/lp-hero-lilith.webp" alt="Lilith, close-cropped dark hair, in a black sculpted shell collar against a pale studio wall, looking at the camera. AI-generated image of a fictional person." width={2200} height={1238} fetchPriority="high" />
       </div>
-      <div className="arr-veil" aria-hidden="true" />
-      <p className="arr-year" aria-hidden="true">{year}</p>
-      <p className="sr" aria-live="polite">{stage === 'then' ? 'The year is 2100.' : ''}</p>
+      <div className="arr-void" aria-hidden="true">{room ? <img src={room} alt="" /> : hall}</div>
+      <div className="arr-light" aria-hidden="true" />
+      <div className="arr-now" aria-hidden={stage !== 'now'}>
+        {Array.from({ length: BANDS }, (_, i) => (
+          <div key={i} className="arr-band" style={{ '--i': i, '--top': `${(100 / BANDS) * i}%`, '--bot': `${100 - (100 / BANDS) * (i + 1)}%` } as React.CSSProperties} aria-hidden={i > 0 ? 'true' : undefined}>{page}</div>
+        ))}
+      </div>
       <div className="arr-prompt">
-        <p className="arr-lede">You are here.</p>
         <button className="arr-go" onClick={go}>Move forward</button>
-        <button className="arr-skip" onClick={arrive}>Skip to 2100</button>
+        <button className="arr-skip" onClick={meet}>Skip</button>
         <noscript><a className="arr-skip" href="/genesis">Enter the house</a></noscript>
       </div>
+      <div className="arr-caption">
+        <p className="arr-name">Lilith</p>
+        <p className="arr-enter"><a href="/genesis">Come in</a></p>
+        <p className="arr-links"><a href="/philosophy">What the house believes</a></p>
+      </div>
+      <p className="sr" aria-live="polite">{stage === 'meet' ? 'You have arrived. A person is looking at you.' : ''}</p>
     </main>
   );
 }
