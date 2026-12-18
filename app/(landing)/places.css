@@ -22,7 +22,8 @@
 @keyframes arr-settle { from { transform: scale(1.06); } to { transform: scale(1); } }
 .arr-void { position: absolute; inset: 0; opacity: 0; transform-origin: 50% 46%; }
 .arr-void svg, .arr-void img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.st-hall .arr-void { opacity: 1; animation: arr-walk 3.6s cubic-bezier(.45, 0, .2, 1) both; }
+.st-hall .arr-void { opacity: 1; animation: arr-walk 3.6s cubic-bezier(.45, 0, .2, 1) both, arr-focus 1.9s ease-out both; }
+@keyframes arr-focus { from { filter: blur(18px) brightness(1.6); } to { filter: blur(0) brightness(1); } }
 .st-meet .arr-void { opacity: 0; transition: opacity 1.4s ease; }
 @keyframes arr-walk { from { transform: scale(1); } to { transform: scale(1.7); } }
 .arr-light { position: absolute; left: 50%; top: 46%; width: 12vw; height: 36vh; transform: translate(-50%, -50%); background: radial-gradient(ellipse at center, #f4f2ed 0%, rgba(244, 242, 237, .75) 38%, transparent 72%); opacity: 0; pointer-events: none; border-radius: 50% 50% 0 0; }
@@ -30,13 +31,12 @@
 .st-meet .arr-light { opacity: 0; transition: opacity 1.2s ease; }
 @keyframes arr-open { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.3); } 60% { opacity: .9; } 100% { opacity: 1; transform: translate(-50%, -50%) scale(7); } }
 /* the familiar page, cut in bands that slide off in alternating directions */
-.arr-now { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
-.arr-band { position: absolute; inset: 0; background: #ecEAE4; clip-path: inset(calc(var(--top) - 1px) 0 calc(var(--bot) - 1px) 0); color: #191b19; transition: transform 1s cubic-bezier(.7, 0, .3, 1), opacity .9s ease; transition-delay: calc(var(--i) * 70ms); }
+.arr-now { position: absolute; inset: 0; z-index: 3; pointer-events: none; perspective: 700px; perspective-origin: 50% 46%; }
+.arr-band { position: absolute; inset: 0; background: #ecEAE4; clip-path: inset(calc(var(--top) - 1px) 0 calc(var(--bot) - 1px) 0); color: #191b19; transition: transform 1.5s cubic-bezier(.6, 0, .2, 1), opacity 1.1s ease, filter 1.3s ease; transition-delay: calc(var(--i) * 70ms); }
 .arr-page { position: absolute; left: var(--gut); top: 36%; width: min(46vw, 30ch); }
 .arr-big { font-size: clamp(26px, 3vw, 46px); font-weight: 300; letter-spacing: -.03em; line-height: 1.1; margin-top: 12px; }
 .arr-lede { font-size: 15px; }
-.st-break .arr-band, .st-hall .arr-band, .st-meet .arr-band { opacity: 0; transform: translateX(calc((var(--i) - 3) * 18vw)); }
-.st-break .arr-band:nth-child(even), .st-hall .arr-band:nth-child(even), .st-meet .arr-band:nth-child(even) { transform: translateX(calc((3 - var(--i)) * 16vw - 10vw)); }
+.st-break .arr-band, .st-hall .arr-band, .st-meet .arr-band { opacity: 0; filter: blur(16px); transform: translateZ(-820px) rotateY(calc((var(--i) - 3) * 7deg)) scale(.82); }
 .st-hall .arr-now, .st-meet .arr-now { visibility: hidden; transition: visibility 0s 1.4s; }
 .arr-caption { position: absolute; z-index: 4; left: var(--gut); bottom: 6vh; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; opacity: 0; pointer-events: none; transition: opacity 1.4s ease .8s; color: #191b19; }
 .st-meet .arr-caption { opacity: 1; pointer-events: auto; }
@@ -49,7 +49,7 @@
 .arr-go { font: inherit; font-size: clamp(28px, 3.2vw, 48px); font-weight: 300; letter-spacing: -.03em; background: none; border: 0; padding: 0 0 6px; color: #191b19; border-bottom: 1px solid #191b19; cursor: pointer; }
 .arr-skip { font: inherit; font-size: 14px; background: none; border: 0; padding: 0; color: #191b19; opacity: .6; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .arr .arr-go:focus-visible, .arr .arr-skip:focus-visible, .arr a:focus-visible { outline: 2px solid #191b19; outline-offset: 6px; }
-@media (prefers-reduced-motion: reduce) { .arr-band, .arr-photo, .arr-caption, .arr-void, .arr-light { transition: none; animation: none !important; } .st-meet .arr-photo img { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .arr-band, .arr-photo, .arr-caption, .arr-void, .arr-light { transition: none; animation: none !important; filter: none !important; } .st-meet .arr-photo img { animation: none; } }
 @media (max-width: 860px) {
   .arr-photo img { width: 100%; object-position: 54% 4%; }
   .arr-prompt { right: auto; left: var(--gut); top: auto; bottom: 27vh; transform: none; }

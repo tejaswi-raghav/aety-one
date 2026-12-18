@@ -20,14 +20,24 @@ for (const id of ['sophiae', 'aenoch']) {
   A.push({ file: `public/flow/portrait-${id}.webp`, kind: 'image', aspect: '16:9', size: '1600x900', group: 'People', composition: 'Shoulders-up studio portrait, subject slightly right of centre, eyes on the upper third line, neutral expression, grey studio wall.', lighting: 'Soft key from camera left, large source, gentle fill, matches the existing six portraits.', palette: 'Muted grey wall #C9CCCB, natural skin, wardrobe per spec.', ref: `Attach public/flow/portrait-lilith.webp for lighting and grade ONLY (not the face). Identity comes from the written spec below.`, place: `Hall of Inhabitants bay, /genesis/${id}, Ceremony cast list.`,
     prompt: `Studio portrait, shoulders up, of ${c.name}, a fictional adult aged ${c.age}: ${c.skin}; ${c.build}; ${c.face.join('; ')}; hair: ${c.hair}; eyes: ${c.eyes}. Wardrobe: ${id === 'sophiae' ? 'charcoal tailored jacket, round glasses' : 'glacial white translucent mesh collar'}. Plain grey studio backdrop, 85mm, shallow depth of field, calm direct gaze. ${COMMON}` });
 }
+const ENC: Record<string, string> = {
+  adaem: 'Camera low, about knee height, tilted up: he is seen from below, standing at full height, his presence physical and monumental against the structure behind. Weight settled, hands relaxed, eyes level to the horizon, not to the lens.',
+  evae: 'She is seen through a translucent membrane that hangs between camera and subject: soft diffusion that thins toward one side so her face resolves there; she is mid-turn, handling a living plant stem, unaware of the camera at first.',
+  lilith: 'Face to face. Camera at exact eye height, centred, symmetrical. She looks directly into the lens, unhurried, without smiling. Nothing else competes with her gaze.',
+  lucael: 'Backlit by a very bright source behind and above; his face is partly bleached by light but his eyes are sharp and catch it. He is seated on a single chair placed on a line on the floor, looking slightly past the lens.',
+  kaein: 'Caught in motion: a wide, slightly low frame as he walks past the camera through the structure, mid-stride, cropped at the edges of the frame, slight natural motion blur in the far hand only.',
+  aebel: 'An ordinary quiet moment, not a portrait: she is seated beside a tall window, reading a small bound book held in both hands, her gaze lowered to the page; through the window, out of focus, the unfamiliar towers of the civilisation. Warm natural window light on one side of her face. The camera is across the room and does not interrupt her.',
+  sophiae: 'She is absorbed in something: examining a small preserved object under a lamp on a long table in front of layered archive shelves; her face is in three-quarter profile, concentrating. She has not noticed the camera.',
+  aenoch: 'A very wide frame of a vast white architectural horizon at cloud level; the figure is small, standing at the far end of a long white platform, seen from a great distance, facing the horizon, back or three-quarter turned, clearly a human being, scale readable.',
+};
 // B. Rooms, empty and with the person
 for (const e of ENVS) {
   const c = name(e.id);
   A.push({ file: `public/world/room-${e.id}.webp`, kind: 'image', aspect: '16:9', size: '2560x1440', group: 'Rooms', composition: `${e.scene} Leave the right third calm and uncluttered so type can sit over it.`, lighting: e.light, palette: e.palette, ref: `No person. Style reference: attach one finished room from this set once approved so the eight share a grade.`, place: `Background of /genesis/${e.id}; Hall bay hover; transition plate.`,
     prompt: `${e.scene} Shared architecture of the whole civilisation: ${DNA} ${e.light} Palette: ${e.palette} Materials: ${e.materials}. ${e.camera}. Architectural photography, deep focus. ${COMMON}` });
   const lk = looksOfCast(e.id)[0];
-  A.push({ file: `public/world/full-${e.id}.webp`, kind: 'image', aspect: '3:4', size: '2400x3200', group: 'People in their rooms', composition: `Three-quarter-length figure, standing, slightly off-centre, the room ${e.room} visible behind and around, subject small enough to feel inside the architecture, calm pose that expresses: ${c.movement}`, lighting: e.light, palette: e.palette, ref: `Attach public/flow/portrait-${e.id}.webp: keep the SAME face, hair and age exactly. Attach public/world/room-${e.id}.webp (once it exists) for the room.`, place: `/genesis/${e.id} hero; Hall bay (full-length crop); Ceremony chapter card.`,
-    prompt: `Shared architecture of the whole civilisation: ${DNA} The same person as the attached portrait (${c.name}, ${c.age}, hair: ${c.hair.replace(/\.$/, '')}), standing in ${e.room}: ${e.scene.replace(/ No people\.$/, '')} Wearing a concept look in the spirit of "${lk.name}": ${lk.concept} ${e.light} Palette: ${e.palette} 50mm, vertical frame, editorial campaign still. ${COMMON}` });
+  A.push({ file: `public/world/full-${e.id}.webp`, kind: 'image', aspect: '3:4', size: '2400x3200', group: 'People in their rooms', composition: `Editorial frame with the room ${e.room} visible behind and around the subject, who is small enough to feel inside the architecture. ${ENC[e.id]} Movement character: ${c.movement}`, lighting: e.light, palette: e.palette, ref: `Attach public/flow/portrait-${e.id}.webp: keep the SAME face, hair and age exactly. Attach public/world/room-${e.id}.webp (once it exists) for the room.`, place: `/genesis/${e.id} hero; Hall bay (full-length crop); Ceremony chapter card.`,
+    prompt: `Shared architecture of the whole civilisation: ${DNA} The same person as the attached portrait (${c.name}, ${c.age}, hair: ${c.hair.replace(/\.$/, '')}), standing in ${e.room}: ${e.scene.replace(/ No people\.$/, '')} Wearing a concept look in the spirit of "${lk.name}": ${lk.concept} ${e.light} Palette: ${e.palette} ${ENC[e.id]} Vertical frame, editorial campaign still. ${COMMON}` });
 }
 // C. Garment photography: 3 per look
 for (const l of LOOKS) {
@@ -63,6 +73,29 @@ for (const [f, comp, light, pal, ref] of FLOWS) A.push({ file: f, kind: 'film', 
 for (const id of ['aebel', 'sophiae', 'aenoch']) { const c = name(id); A.push({ file: `public/flow/clip-${id}.mp4`, kind: 'film', aspect: '16:9', size: '1920x1080, 8s, 24fps', group: 'Cinematic', composition: `Medium shot of ${c.name} in their room, starting still, then ${c.movement} They end looking toward camera.`, lighting: ENVS.find((e) => e.id === id)!.light, palette: ENVS.find((e) => e.id === id)!.palette, ref: `Start frame: public/world/full-${id}.webp (or portrait-${id}.webp). Keep the same face.`, place: `/genesis/${id}, Ceremony chapter.`, prompt: `${c.name}, ${c.age}, in ${ENVS.find((e) => e.id === id)!.room}: ${c.movement} ${FILM}` }); }
 for (const e of ENVS) A.push({ file: `public/world/room-${e.id}.mp4`, kind: 'film', aspect: '16:9', size: '1920x1080, 8s, 24fps', group: 'Cinematic', composition: `${e.scene} Only the light and air move (dust, a curtain, reflected movement); no person. Imperceptibly slow push-in.`, lighting: e.light, palette: e.palette, ref: `Start frame: public/world/room-${e.id}.webp.`, place: `/genesis/${e.id} ambient loop; threshold transition into the room.`, prompt: `${e.scene} ${e.light} ${FILM}` });
 
+// F2. Arrival keyframes (the three stages of the arrival, as stills; the film is built from these in Google Flow)
+const ARRIVAL: [string, string, string][] = [
+  ['1-departure', 'The familiar world dissolving: a plain porcelain-white contemporary room, shot from the visitor\'s eye height, the edges of the room already smearing and refracting as if seen through thick glass, depth collapsing toward a single vanishing point; a grey wool coat on a hook is the last recognisable object.', 'Flat overcast daylight turning cold and directional toward the vanishing point.'],
+  ['2-threshold', 'First-person view walking down a long obsidian hall toward one tall pointed arch of pale light, its reflection doubling it in the polished floor; a single human-scale figure in a tapered coat stands under the arch, scale clear.', 'One narrow overhead cold light, the arch glowing as a structural material.'],
+  ['3-contact', 'The arch has opened into a pale studio wall; Lilith stands close and centred, eye height, and has just noticed the visitor, her eyes meeting the lens, a faint change in her expression, nothing else in the frame.', 'Soft pale daylight, slight rim of cold light on the collar.'],
+];
+for (const [k, d, l] of ARRIVAL) A.push({ file: `public/world/arrival-${k}.webp`, kind: 'image', aspect: '16:9', size: '2560x1440', group: 'Arrival', composition: d, lighting: l, palette: 'Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.', ref: k.startsWith('3') ? 'Attach public/flow/portrait-lilith.webp: same face, hair and age exactly.' : 'Use public/world/room-lilith.webp (once it exists) as the architectural reference for keyframes 2 and 3.', place: '/ (Arrival). Also the start/end frames for the Google Flow arrival film.', prompt: `${d} ${l} ${k === '2-threshold' ? 'Shared architecture of the whole civilisation: ' + DNA : ''} Photorealistic cinematic still, 28mm, no text, no HUD, no neon, no lens flare. Original fictional subject; resembles no real person.` });
+
+
+const PILOT_LOOKS = ['aegis-mantle', 'crane-coat', 'plinth-coat']; // one per pilot person: Lilith, Evæ, Adæm
+const PILOT_MATS = ['titanium', 'organza', 'heavy-wool'];
+const PILOT_FILES = [
+  'public/flow/portrait-sophiae.webp', 'public/flow/portrait-aenoch.webp',
+  'public/world/room-lilith.webp', 'public/world/room-evae.webp', 'public/world/room-adaem.webp',
+  'public/world/full-lilith.webp', 'public/world/full-evae.webp', 'public/world/full-adaem.webp',
+  ...PILOT_LOOKS.flatMap((l) => ['hero', 'back', 'detail'].map((v) => `public/garments/${l}/${v}.webp`)),
+  'public/world/arrival-1-departure.webp', 'public/world/arrival-2-threshold.webp', 'public/world/arrival-3-contact.webp',
+  ...PILOT_MATS.map((m) => `public/materials/${m}.webp`),
+];
+const PILOT = PILOT_FILES.map((f) => A.find((a) => a.file === f)!);
+const missingPilot = PILOT_FILES.filter((f) => !A.some((a) => a.file === f));
+if (missingPilot.length) throw new Error('pilot files not in manifest: ' + missingPilot.join(', '));
+
 // outputs
 const status = (f: string) => fs.existsSync(path.join(ROOT, f)) ? 'EXISTS' : 'MISSING';
 if (process.argv.includes('--check')) {
@@ -74,9 +107,13 @@ if (process.argv.includes('--check')) {
   fs.writeFileSync('lib/world/manifest.json', JSON.stringify(A.map(({ prompt, composition, lighting, ref, ...r }) => r), null, 1));
   const groups = [...new Set(A.map((a) => a.group))];
   let md = `# ÆTY ONE: production prompts\n\nGenerated by \`scripts/world-assets.mts\` from the cast, the looks and the rooms: edit the data, re-run, never hand-edit. ${A.length} assets (${A.filter((a) => a.kind === 'image').length} ImageGen images, ${A.filter((a) => a.kind === 'film').length} Google Flow films).\n\nHow to use: generate in the group order below (rooms before people-in-rooms, hero before back/detail), save to the exact filename, then run \`node --experimental-strip-types scripts/world-assets.mts --check\`. The site picks files up at the next build; nothing is wired to a placeholder.\nImages: WebP at the size given (convert from PNG, quality 82). Films: MP4 H.264. Every asset is AI-generated: keep the on-page disclosure.\nHouse rule in every prompt: ${COMMON}\n`;
+  const entry = (a: Asset) => `\n### \`${a.file}\`\n- **Tool:** ${a.kind === 'film' ? 'Google Flow (image-to-video where a start frame is named)' : 'ImageGen'}\n- **Aspect / size:** ${a.aspect}, ${a.size}\n- **Composition:** ${a.composition}\n- **Lighting:** ${a.lighting}\n- **Palette:** ${a.palette}\n- **Character / reference:** ${a.ref}\n- **Placement:** ${a.place}\n- **Prompt:**\n\n> ${a.prompt}\n`;
+  md += `\n## PILOT BATCH: ${PILOT.length} assets, generate these first and nothing else\n\nPurpose: prove one visual language before scaling. Do not start the other ${A.length - PILOT.length} assets until gates 1 to 4 are passed.\n\n**Order and gates**\n1. Identities: the two missing portraits (Sophiæ, Ænoch). Gate: faces are distinct from the six existing portraits and from each other.\n2. Rooms: The Void, The Biosphere, The Foundry. Gate: all three share the architectural DNA (pointed arch, bilateral symmetry, one material junction, a human-scale door) yet read as different places. Attach the approved Void to the other two as the style reference.\n3. People in rooms: Lilith, Evæ, Adæm, each from their own portrait and room. Gate: same face as the portrait; the camera is the one written for that person (Lilith face to face, Evæ through the membrane, Adæm from below).\n4. Master looks (3 only, ${PILOT_LOOKS.join(', ')}): generate hero.webp first. **Approve the hero before generating back and detail**, and attach the approved hero to both. Gate: same seams, proportions, material and colour across all three views of each look. Only after all three looks pass may the other 24 looks start.\n5. Arrival keyframes (3), then material macros (3: ${PILOT_MATS.join(', ')}).\n\nNo paid API. These run in ChatGPT ImageGen (images) and Google Flow (the later arrival film, built from keyframes 1 to 3).\n`;
+  for (const a of PILOT) md += entry(a);
+  md += `\n---\n\n# Full manifest (all ${A.length}), grouped\n`;
   for (const g of groups) {
     md += `\n## ${g}\n`;
-    for (const a of A.filter((x) => x.group === g)) md += `\n### \`${a.file}\`\n- **Tool:** ${a.kind === 'film' ? 'Google Flow (image-to-video where a start frame is named)' : 'ImageGen'}\n- **Aspect / size:** ${a.aspect}, ${a.size}\n- **Composition:** ${a.composition}\n- **Lighting:** ${a.lighting}\n- **Palette:** ${a.palette}\n- **Character / reference:** ${a.ref}\n- **Placement:** ${a.place}\n- **Prompt:**\n\n> ${a.prompt}\n`;
+    for (const a of A.filter((x) => x.group === g)) md += entry(a);
   }
   fs.writeFileSync('docs/ASSET-PROMPTS.md', md);
   console.log('wrote', A.length, 'assets;', 'docs/ASSET-PROMPTS.md', fs.statSync('docs/ASSET-PROMPTS.md').size, 'bytes');

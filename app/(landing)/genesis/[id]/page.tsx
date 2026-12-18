@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CAST, castById } from '@/lib/genesis/cast';
 import { lookById } from '@/lib/anatomy/looks';
-import { envById, ENVS } from '@/lib/world/environments';
+import { envById, ringStep } from '@/lib/world/environments';
 import { has, firstOf } from '@/lib/world/assets';
 import { Section } from '@/components/world/Section';
 import { LandingNav } from '../../LandingNav';
@@ -25,7 +25,7 @@ export default async function Room({ params }: { params: Promise<{ id: string }>
   const clip = has(`/flow/clip-${id}.mp4`) ? `/flow/clip-${id}.mp4` : undefined;
   const person = full ?? crop ?? wide;
   const alt = `${c.name}, an AI-generated image of a fictional person`;
-  const i = CAST.findIndex((x) => x.id === id); const next = CAST[(i + 1) % CAST.length]; const nextEnv = envById(next.id)!;
+  const next = castById(ringStep(id, 1))!; const nextEnv = envById(next.id)!; const prev = castById(ringStep(id, -1))!; const prevEnv = envById(prev.id)!;
   const style = { '--rbg': e.bg, '--rink': e.ink, '--racc': e.accent, '--rhush': e.hush } as React.CSSProperties;
   const vt = { viewTransitionName: `n-${id}` } as React.CSSProperties;
   const Setting = <div className="rm-set">{room ? <img src={room} alt={`${e.room}, an AI-generated architectural image`} /> : <Section env={e} />}</div>;
@@ -43,11 +43,11 @@ export default async function Room({ params }: { params: Promise<{ id: string }>
         {id === 'lilith' && <>{person && <img className="rm-fig" src={person} alt={alt} />}{Name}</>}
         {id === 'lucael' && <Lamp>{person && <img className="rm-fig" src={person} alt={alt} />}{Name}</Lamp>}
         {id === 'kaein' && <>{clip ? <video className="rm-fig" src={clip} poster={person} autoPlay muted loop playsInline aria-label={`${c.name} in motion, AI-generated concept film`} /> : person && <img className="rm-fig" src={person} alt={alt} />}{Name}</>}
-        {id === 'aebel' && <>{person && <img className="rm-fig" src={person} alt={alt} />}{Name}</>}
+        {id === 'aebel' && <>{person && <div className="rm-aperture"><img src={person} alt={alt} /><i /><i /><i /></div>}<div className="rm-shaft" aria-hidden="true" />{Name}</>}
         {id === 'sophiae' && <>{Name}<p className="rm-busy">She is busy with something else.</p></>}
         {id === 'aenoch' && <>{Name}</>}
         {!person && !['sophiae', 'aenoch'].includes(id) && null}
-        <p className="rm-cap">{e.room}{!room && ' · architectural drawing, not a photograph'}{!person && ' · not yet photographed'}</p>
+        <p className="rm-cap">{e.room}{!room && ' · architectural drawing, not a photograph'}{!person && ' · not yet photographed'}{id === 'aebel' && !full && ' · this portrait stands in for a photograph of an ordinary moment'}</p>
       </section>
 
       <section className="rm-body">
@@ -78,8 +78,9 @@ export default async function Room({ params }: { params: Promise<{ id: string }>
       </section>
 
       <a className="rm-next" href={`/genesis/${next.id}`} style={{ '--nbg': nextEnv.bg, '--nink': nextEnv.ink } as React.CSSProperties}>
-        <span className="fine">Next</span><span className="rm-next-n">{next.name}</span><span className="fine">{nextEnv.room}</span>
+        <span className="fine">Next, along the ring</span><span className="rm-next-n">{next.name}</span><span className="fine">{nextEnv.room}</span>
       </a>
+      <p className="rm-ring"><a href={`/genesis/${prev.id}`}>Back to {prev.name}, {prevEnv.room}</a><span>The eight rooms stand around one ring. Open the map from the top bar to see where you are.</span></p>
     </main>
   );
 }

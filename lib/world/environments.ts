@@ -53,3 +53,7 @@ export const ENVS: Env[] = [
     palette: 'Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.', materials: 'pale stone, cloud, one low table of pale wood', camera: '50mm, centred, horizon at one third, locked off' },
 ];
 export const envById = (id: string) => ENVS.find((e) => e.id === id);
+
+/** The civilisation as a place: eight rooms around one ring, clockwise from the top. Neighbours on the ring are neighbours in space. */
+export const RING = ['aenoch', 'sophiae', 'lucael', 'lilith', 'kaein', 'aebel', 'adaem', 'evae'] as const;
+export const ringStep = (id: string, d: 1 | -1) => { const i = RING.indexOf(id as (typeof RING)[number]); return RING[(i + d + RING.length) % RING.length]; };

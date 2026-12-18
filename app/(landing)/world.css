@@ -37,10 +37,15 @@
 .rm-lamp { position: absolute; inset: 0; }
 .rm-lucael .rm-fig { inset: 0; width: 100%; height: 100%; object-position: 50% 24%; }
 .rm-glare { position: absolute; inset: 0; z-index: 3; background: linear-gradient(180deg, #fff 0 22%, rgba(255, 255, 255, .86) 34%, rgba(255, 255, 255, .5) 44%, rgba(255, 255, 255, .86) 56%, #fff 70%); transition: opacity .7s; }
-.rm-lamp.low .rm-glare { opacity: .08; }
+.rm-glare { opacity: var(--lux, 1); }
+.rm-lamp.down .rm-glare, .rm-lamp.down .rm-fig { transition: opacity 1.6s cubic-bezier(.2, .7, .2, 1), filter 1.6s cubic-bezier(.2, .7, .2, 1); }
+.rm-lamp.up .rm-glare, .rm-lamp.up .rm-fig { transition: opacity .25s ease, filter .25s ease; }
+.rm-lucael .rm-fig { filter: blur(calc(var(--lux, 1) * 9px)) brightness(calc(1 + var(--lux, 1) * .5)); }
 .rm-lucael .rm-name { right: var(--gut); bottom: 9svh; font-size: clamp(54px, 11vw, 200px); }
-.rm-dim { position: absolute; z-index: 7; left: var(--gut); top: 50%; background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 4px; font: inherit; font-size: 15px; color: var(--rink); cursor: pointer; }
-@media (prefers-reduced-motion: reduce) { .rm-glare { transition: none; } }
+.rm-dim { position: absolute; z-index: 7; left: var(--gut); top: 50%; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--rink); }
+.rm-dim input { width: min(220px, 40vw); accent-color: var(--rink); cursor: pointer; }
+.rm-dim input:focus-visible { outline: 2px solid var(--rink); outline-offset: 6px; }
+@media (prefers-reduced-motion: reduce) { .rm-lamp .rm-glare, .rm-lamp .rm-fig { transition: none !important; } }
 
 /* KÆIN is encountered in motion: wide, cropped, the name running off the frame. */
 .rm-kaein .rm-fig { left: -8vw; top: 0; width: 120vw; height: 100%; object-position: 50% 28%; }
@@ -49,9 +54,15 @@
 .rm-kaein .rm-enc::after { content: ''; position: absolute; inset: 0; z-index: 3; background: repeating-linear-gradient(0deg, transparent 0 46px, rgba(232, 228, 219, .07) 46px 47px); pointer-events: none; }
 
 /* ÆBEL is close and naturally lit: a small frame, a window's light, a letter set beside it. */
-.rm-aebel .rm-fig { left: 12vw; top: 14svh; height: 72svh; width: auto; aspect-ratio: 4/5; max-width: 80vw; box-shadow: 0 30px 80px rgba(0, 0, 0, .35); }
-.rm-aebel .rm-enc::after { content: ''; position: absolute; inset: 0; z-index: 3; background: radial-gradient(60% 70% at 24% 40%, rgba(255, 214, 160, .22), transparent 70%); pointer-events: none; }
-.rm-aebel .rm-name { right: var(--gut); top: 30svh; font-size: clamp(48px, 8vw, 150px); }
+.rm-aperture { position: absolute; z-index: 2; left: 58vw; top: 9svh; width: clamp(210px, 25vw, 400px); height: 76svh; clip-path: polygon(50% 0, 66% 5%, 82% 15%, 94% 31%, 100% 50%, 100% 100%, 0 100%, 0 50%, 6% 31%, 18% 15%, 34% 5%); background: #1b0d10; }
+.rm-aperture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% 14%; transform: scale(1.12); transform-origin: 40% 30%; filter: sepia(.28) saturate(.85) brightness(.82); }
+.rm-aperture i { position: absolute; z-index: 1; background: #3b1a1f; }
+.rm-aperture i:nth-of-type(1), .rm-aperture i:nth-of-type(2) { display: none; } .rm-aperture i:nth-of-type(3) { left: 0; right: 0; top: 80%; height: 6px; }
+.rm-shaft { position: absolute; z-index: 4; left: 8vw; right: 10vw; top: 0; bottom: 0; background: linear-gradient(104deg, transparent 22%, rgba(255, 214, 160, .20) 44%, rgba(255, 214, 160, .05) 62%, transparent 76%); mix-blend-mode: screen; pointer-events: none; }
+.rm-aebel .rm-name { left: var(--gut); bottom: 9svh; font-size: clamp(26px, 3.4vw, 54px); font-weight: 300; letter-spacing: -.03em; text-transform: none; }
+.rm-aebel .rm-cap { left: var(--gut); bottom: 22px; }
+.rm-ring { padding: 4svh var(--gut) 8svh; display: grid; gap: 8px; font-size: 14px; background: var(--nbg, inherit); }
+.rm-ring a { border-bottom: 1px solid currentColor; width: fit-content; padding-bottom: 2px; } .rm-ring span { opacity: .7; max-width: 52ch; }
 
 /* SOPHIÆ is already engaged with something else when we arrive. */
 .rm-sophiae .rm-name { left: var(--gut); top: 18svh; font-size: clamp(48px, 8vw, 150px); }
@@ -94,8 +105,7 @@
   .rm-evae .rm-fig { right: 0; height: 80svh; }
   .rm-evae .rm-film i:nth-child(1) { left: 10%; width: 40%; } .rm-evae .rm-film i:nth-child(2) { left: 44%; } .rm-evae .rm-film i:nth-child(3) { left: 66%; }
   .rm-kaein .rm-fig { width: 170vw; left: -40vw; }
-  .rm-aebel .rm-fig { left: 6vw; top: 12svh; height: 56svh; } .rm-aebel .rm-name { top: auto; bottom: 8svh; right: auto; left: var(--gut); }
-  .rm-wear ul { flex-direction: column; } .rm-wear li { display: block; }
+    .rm-wear ul { flex-direction: column; } .rm-wear li { display: block; }
   .rm-dim { top: 44%; }
 }
 
@@ -266,3 +276,14 @@ html:has(.a2):has(.at), body:has(.a2):has(.at) { background: #c6c9c7; }
 .at-intro .fine a { border-bottom: 1px solid currentColor; }
 .at-tool { background: #f5f6f7; min-height: 70svh; }
 @media (max-width: 860px) { .bq-sec { display: block; } .bq-sec > * { margin-bottom: 18px; } .bq-list { columns: 1; } }
+
+/* The map of the ring */
+.lp-map-btn { background: none; border: 0; padding: 8px 0; font: inherit; font-size: 14px; color: inherit; border-bottom: 1px solid currentColor; cursor: pointer; margin-left: auto; margin-right: 22px; line-height: 1.1; }
+.rm .lp-map-btn { color: var(--rink); } .lk .lp-map-btn { color: var(--i); }
+.rmap { position: fixed; inset: 0; z-index: 70; background: #ecEAE4; color: #191b19; display: grid; place-items: center; padding: 8svh 4vw; }
+.rmap svg { width: min(92vw, 78svh * 1.0, 760px); height: auto; overflow: visible; }
+.rmap a { cursor: pointer; } .rmap a:focus-visible circle { stroke-width: 3; outline: none; } .rmap a:focus-visible text { text-decoration: underline; }
+.rmap a:hover circle { stroke-width: 2.5; }
+.rmap-x { position: absolute; top: 26px; right: var(--gut); background: none; border: 0; border-bottom: 1px solid currentColor; font: inherit; font-size: 14px; padding: 0 0 2px; cursor: pointer; color: inherit; }
+.rmap-note { position: absolute; bottom: 22px; left: var(--gut); font-size: 12px; opacity: .65; }
+@media (max-width: 860px) { .lp-map-btn { margin-right: 18px; } }

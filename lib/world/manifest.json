@@ -1285,5 +1285,32 @@
   "group": "Cinematic",
   "palette": "Glacial white #F5F6F7, liquid mercury #C5C9CE, ice blue #A6DDF2 trace.",
   "place": "/genesis/aenoch ambient loop; threshold transition into the room."
+ },
+ {
+  "file": "public/world/arrival-1-departure.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Arrival",
+  "palette": "Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.",
+  "place": "/ (Arrival). Also the start/end frames for the Google Flow arrival film."
+ },
+ {
+  "file": "public/world/arrival-2-threshold.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Arrival",
+  "palette": "Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.",
+  "place": "/ (Arrival). Also the start/end frames for the Google Flow arrival film."
+ },
+ {
+  "file": "public/world/arrival-3-contact.webp",
+  "kind": "image",
+  "aspect": "16:9",
+  "size": "2560x1440",
+  "group": "Arrival",
+  "palette": "Porcelain #ECEAE4 to obsidian #0E100F to pale studio grey; no colour accents.",
+  "place": "/ (Arrival). Also the start/end frames for the Google Flow arrival film."
  }
 ]
