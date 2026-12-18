@@ -9,13 +9,24 @@ export function RingMap({ open, onClose }: { open: boolean; onClose: () => void 
   const here = usePathname()?.split('/')[2] ?? '';
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => { if (open) (box.current?.querySelector<HTMLElement>('a[aria-current]') ?? box.current?.querySelector<HTMLElement>('a'))?.focus(); }, [open]);
+  useEffect(() => {
+    if (!open) return;
+    const trap = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab' || !box.current) return;
+      const f = [...box.current.querySelectorAll<HTMLElement>('a[href], button')]; if (!f.length) return;
+      const a = document.activeElement as HTMLElement;
+      if (e.shiftKey && (a === f[0] || !box.current.contains(a))) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (a === f[f.length - 1] || !box.current.contains(a))) { e.preventDefault(); f[0].focus(); }
+    };
+    document.addEventListener('keydown', trap); return () => document.removeEventListener('keydown', trap);
+  }, [open]);
   if (!open) return null;
   const R = 150, C = 200;
   const pts = RING.map((id, i) => { const a = (i * 45 - 90) * Math.PI / 180; return { id, x: C + R * 1.18 * Math.cos(a), y: C + R * Math.sin(a), e: ENVS.find((e) => e.id === id)!, c: CAST.find((c) => c.id === id)! }; });
   return (
     <div className="rmap" ref={box} role="dialog" aria-modal="true" aria-label="Map of the eight rooms">
       <button type="button" className="rmap-x" onClick={onClose}>Close map</button>
-      <svg viewBox="0 0 400 400" role="group" aria-label="The eight rooms, clockwise from the top">
+      <svg viewBox="-20 0 440 400" role="group" aria-label="The eight rooms, clockwise from the top">
         <ellipse cx={C} cy={C} rx={R * 1.18} ry={R} fill="none" stroke="currentColor" strokeOpacity=".35" strokeDasharray="2 5" />
         <ellipse cx={C} cy={C} rx={R * .58} ry={R * .48} fill="none" stroke="currentColor" strokeOpacity=".5" />
         {pts.map((p) => <line key={p.id} x1={C} y1={C} x2={p.x} y2={p.y} stroke="currentColor" strokeOpacity=".16" />)}

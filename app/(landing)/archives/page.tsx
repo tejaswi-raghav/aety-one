@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: 'The archives: ÆTY ONE', description
 const ERAS = [
   { y: '2026', bg: '#e8e4db', ink: '#191b19', t: 'The last ordinary wardrobe.', d: 'A grey wool coat and trousers. Clothing is chosen for how it looks in a photograph and discarded within a season.' },
   { y: '2045', bg: '#c8c1af', ink: '#262820', t: 'The collar rises.', d: 'Heat-set pleats hold their shape for years. Outerwear starts to be built rather than sewn, and the first repair studios open.' },
-  { y: '2065', bg: '#817c6b', ink: '#f0ede4', t: 'Tailoring at the scale of buildings.', d: 'The coat is monumental and cantilevered. It is worn rarely, passed on, and altered by each owner.' },
+  { y: '2065', bg: '#5f5b4d', ink: '#f0ede4', t: 'Tailoring at the scale of buildings.', d: 'The coat is monumental and cantilevered. It is worn rarely, passed on, and altered by each owner.' },
   { y: '2085', bg: '#424e49', ink: '#e8ebe7', t: 'Layers you can see through.', d: 'Fluid, translucent layers over a fitted base. A garment is judged by what it lets light do.' },
   { y: '2100', bg: '#0e100f', ink: '#e8e4db', t: 'No permanent form.', d: 'A sculpted shell collar in matte black with a fine metallic edge. It is decided on the day and worn once as itself.' },
 ];

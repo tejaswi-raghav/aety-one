@@ -1,7 +1,7 @@
 /* ÆTY ONE — ANATOMY 2100 design system */
 html:has(.a2), body:has(.a2) { background: #f5f6f7; color: #292b2d; }
 .a2 {
-  --mercury: #c5c9ce; --titanium: #9299a1; --steel: #666d75; --ice: #a6ddf2; --glacial: #f5f6f7; --beige: #ddd3c2; --taupe: #a99e8b; --charcoal: #292b2d; --black: #080808;
+  --mercury: #c5c9ce; --titanium: #9299a1; --steel: #596068; --ice: #a6ddf2; --glacial: #f5f6f7; --beige: #ddd3c2; --taupe: #a99e8b; --charcoal: #292b2d; --black: #080808;
   --fam: #9299a1; --ground: #f5f6f7;
   --display: 'Barlow Condensed', 'Arial Narrow', sans-serif; --sans: 'Inter Tight Variable', 'Inter Tight', Arial, sans-serif; --mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
   --gut: clamp(16px, 3vw, 44px);

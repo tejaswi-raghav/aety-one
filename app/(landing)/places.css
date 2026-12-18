@@ -38,8 +38,8 @@
 .arr-lede { font-size: 15px; }
 .st-break .arr-band, .st-hall .arr-band, .st-meet .arr-band { opacity: 0; filter: blur(16px); transform: translateZ(-820px) rotateY(calc((var(--i) - 3) * 7deg)) scale(.82); }
 .st-hall .arr-now, .st-meet .arr-now { visibility: hidden; transition: visibility 0s 1.4s; }
-.arr-caption { position: absolute; z-index: 4; left: var(--gut); bottom: 6vh; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; opacity: 0; pointer-events: none; transition: opacity 1.4s ease .8s; color: #191b19; }
-.st-meet .arr-caption { opacity: 1; pointer-events: auto; }
+.arr-caption { position: absolute; z-index: 4; left: var(--gut); bottom: 6vh; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; opacity: 0; pointer-events: none; transition: opacity 1.4s ease .8s, visibility 0s linear .8s; color: #191b19; visibility: hidden; }
+.st-meet .arr-caption { opacity: 1; pointer-events: auto; visibility: visible; }
 .arr-name { font-size: clamp(54px, 7vw, 120px); line-height: .85; }
 .arr-enter a, .arr-links a { border-bottom: 1px solid currentColor; padding-bottom: 3px; font-size: 17px; }
 .arr-links a { font-size: 14px; opacity: .75; }

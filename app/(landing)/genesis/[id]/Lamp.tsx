@@ -16,7 +16,7 @@ export function Lamp({ children }: { children: React.ReactNode }) {
       {children}
       <div className="rm-glare" aria-hidden="true" />
       <label className="rm-dim"><span>Light</span>
-        <input type="range" min={0} max={100} step={1} value={lux} onChange={(e) => set(+e.target.value)} aria-valuetext={lux > 66 ? 'very bright' : lux > 33 ? 'bright' : lux > 10 ? 'dimmed' : 'low'} />
+        <input type="range" min={0} max={100} step={5} value={lux} onChange={(e) => set(+e.target.value)} aria-valuetext={lux > 66 ? 'very bright' : lux > 33 ? 'bright' : lux > 10 ? 'dimmed' : 'low'} />
       </label>
     </div>
   );

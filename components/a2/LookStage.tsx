@@ -58,7 +58,7 @@ export function LookStage({ look, initialMode = 'SCULPTURE', modes, onSave, heig
       </div>
       <div className={`a2-stage-view ${height}`}>
         {mode === 'PATTERN' || gl === false ? (
-          <div className="a2-stage-flat">
+          <div className="a2-stage-flat" tabIndex={0} role="group" aria-label="Garment studies, scrollable">
             {gl === false && <p className="a2-note">WebGL is unavailable on this device, so the 3D view is off. The technical drawing is shown instead.</p>}
             <TechFlat look={look} accent={fam.accent} />
           </div>
