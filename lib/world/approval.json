@@ -1,0 +1,441 @@
+{
+ "public/flow/portrait-sophiae.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/portrait-aenoch.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-adaem.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-adaem.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-evae.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-evae.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-lilith.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-lilith.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-lucael.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-lucael.webp": {
+  "status": "awaiting-generation",
+  "at": "2026-12-18"
+ },
+ "public/world/room-kaein.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-kaein.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-aebel.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-aebel.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-sophiae.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-sophiae.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-aenoch.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/full-aenoch.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/rib-line-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/rib-line-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/rib-line-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/costal-architecture/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/costal-architecture/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/costal-architecture/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/ossuary-gown/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/ossuary-gown/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/ossuary-gown/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/tessera-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/tessera-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/tessera-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crane-coat/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crane-coat/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crane-coat/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/net-gown/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/net-gown/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/net-gown/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/quicksilver-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/quicksilver-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/quicksilver-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/meniscus-dress/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/meniscus-dress/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/meniscus-dress/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/liquid-sovereign/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/liquid-sovereign/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/liquid-sovereign/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/glacier-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/glacier-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/glacier-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crevasse-coat/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crevasse-coat/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/crevasse-coat/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/frozen-light-gown/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/frozen-light-gown/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/frozen-light-gown/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/plinth-coat/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/plinth-coat/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/plinth-coat/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cantilever-suit/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cantilever-suit/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cantilever-suit/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/colossus-cape-coat/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/colossus-cape-coat/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/colossus-cape-coat/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/pleat-study-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/pleat-study-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/pleat-study-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/parametric-pallu/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/parametric-pallu/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/parametric-pallu/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/vastra-lattice/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/vastra-lattice/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/vastra-lattice/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/diagrid-set/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/diagrid-set/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/diagrid-set/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cell-division-dress/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cell-division-dress/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cell-division-dress/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cathedral-mesh/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cathedral-mesh/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/cathedral-mesh/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-01-optics/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-01-optics/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-01-optics/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-02-modular-carry/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-02-modular-carry/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-02-modular-carry/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-03-crown/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-03-crown/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/find-03-crown/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/sentinel-suit/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/sentinel-suit/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/sentinel-suit/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/aegis-mantle/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/aegis-mantle/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/aegis-mantle/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/zenith-ascendant/hero.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/zenith-ascendant/back.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/garments/zenith-ascendant/detail.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/metal-coated.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/reflective.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/metal-mesh.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/pleated-technical.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/organza.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/tpu.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/crystalline-film.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/laser-cut.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/brushed-aluminium.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/steel-jewellery.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/titanium.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/concrete-finish.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/heavy-wool.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/materials/satin.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/01-sketch.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/02-pattern.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/03-toile.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/04-material.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/05-construction.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/lab/06-fitting.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/archive/2026.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/archive/2045.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/archive/2065.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/archive/2085.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/archive/2100.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/arrival-corridor.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/ceremony-wide.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/ceremony-close.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/ceremony-finale.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/lab-hands.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/lab-seam.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/lab-fitting.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/archive-walk.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/clip-aebel.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/clip-sophiae.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/flow/clip-aenoch.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-adaem.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-evae.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-lilith.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-lucael.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-kaein.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-aebel.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-sophiae.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/room-aenoch.mp4": {
+  "status": "awaiting-generation"
+ },
+ "public/world/arrival-1-departure.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/arrival-2-threshold.webp": {
+  "status": "awaiting-generation"
+ },
+ "public/world/arrival-3-contact.webp": {
+  "status": "awaiting-generation"
+ }
+}
